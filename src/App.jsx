@@ -30,6 +30,7 @@ const GuiaEnganche = lazy(() => import('./components/pages/GuiaEnganche'))
 const GuiaFOVISSSTE = lazy(() => import('./components/pages/GuiaFOVISSSTE'))
 const GuiaCiudades = lazy(() => import('./components/pages/GuiaCiudades'))
 const GuiaTasas = lazy(() => import('./components/pages/GuiaTasas'))
+const GuiaINFONAVIT = lazy(() => import('./components/pages/GuiaINFONAVIT'))
 
 // Loading component para Suspense
 const Loading = () => (
@@ -227,6 +228,15 @@ function App() {
     return (
       <Suspense fallback={<Loading />}>
         <GuiaTasas onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </Suspense>
+    )
+  }
+
+  if (currentView === 'guia-infonavit-credito-terreno') {
+    return (
+      <Suspense fallback={<Loading />}>
+        <GuiaINFONAVIT onNavigate={handleNavigate} />
         <Footer onNavigate={handleNavigate} />
       </Suspense>
     )

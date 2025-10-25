@@ -31,12 +31,13 @@ export default function Footer({ onNavigate }) {
   ]
 
   const guiasLinks = [
+    { name: 'Crédito INFONAVIT', view: 'guia-infonavit-credito-terreno' },
+    { name: 'Crédito FOVISSSTE', view: 'guia-fovissste-terreno' },
     { name: 'Cómo Calcular TIR', view: 'guia-tir' },
     { name: 'Cómo Calcular VAN', view: 'guia-van' },
     { name: 'Qué es el DTI', view: 'guia-dti' },
     { name: 'Tabla de Amortización', view: 'guia-tabla-amortizacion' },
     { name: 'Enganche Terreno', view: 'guia-enganche-terreno' },
-    { name: 'Crédito FOVISSSTE', view: 'guia-fovissste-terreno' },
     { name: 'Mejores Ciudades', view: 'guia-mejores-ciudades-terrenos' },
     { name: 'Mejores Tasas', view: 'guia-tasas-interes-terreno' }
   ]
