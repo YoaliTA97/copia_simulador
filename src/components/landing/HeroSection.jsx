@@ -5,11 +5,22 @@
 
 import { motion } from 'framer-motion'
 import { Play, TrendingUp, DollarSign, Home, ChevronRight, Mail } from 'lucide-react'
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
+import { trackDemoAgendada, trackTimeOnPage } from '../../lib/analytics'
 
 export default function HeroSection({ onAgendarDemo, onNavigate }) {
   const [showVideo, setShowVideo] = useState(false)
   const [email, setEmail] = useState('')
+
+  // Track tiempo en página para medir engagement
+  useEffect(() => {
+    const startTime = Date.now()
+
+    return () => {
+      const timeSpent = Math.floor((Date.now() - startTime) / 1000)
+      trackTimeOnPage(timeSpent)
+    }
+  }, [])
 
   const metricas = [
     {
@@ -38,6 +49,8 @@ export default function HeroSection({ onAgendarDemo, onNavigate }) {
       // Guardar email para pre-fill en el registro
       localStorage.setItem('datalpine_email_prefill', email)
     }
+    // Track evento de demo agendada
+    trackDemoAgendada('hero_quick_start')
     // Navegar directamente al checkout/registro
     onAgendarDemo()
   }
@@ -110,7 +123,10 @@ export default function HeroSection({ onAgendarDemo, onNavigate }) {
             {/* CTAs */}
             <div className="flex flex-col sm:flex-row gap-4 mb-6">
               <motion.button
-                onClick={onAgendarDemo}
+                onClick={() => {
+                  trackDemoAgendada('hero_main_cta')
+                  onAgendarDemo()
+                }}
                 className="btn-primary py-4 px-8 text-lg flex items-center justify-center gap-2"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
