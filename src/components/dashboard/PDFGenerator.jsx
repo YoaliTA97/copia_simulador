@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { Download, FileText } from 'lucide-react'
+import { trackDocumentoDescargado } from '../../lib/analytics'
 
 export default function PDFGenerator({ resultado, formData }) {
   const formatCurrency = (amount) => {
@@ -370,6 +371,9 @@ export default function PDFGenerator({ resultado, formData }) {
 
     printWindow.document.write(htmlContent)
     printWindow.document.close()
+
+    // Track documento descargado
+    trackDocumentoDescargado(resultado.folio, 'pdf')
   }
 
   return (

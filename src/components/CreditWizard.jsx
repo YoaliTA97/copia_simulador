@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ArrowLeft, ArrowRight, Calculator, Home } from 'lucide-react'
 import { ModeloRiesgoTerrenos } from '../lib/modeloRiesgo'
+import { trackSimulacionIniciada, trackWizardStepCompleted, trackSimulacionCompletada } from '../lib/analytics'
 import StepIndicator from './wizard/StepIndicator'
 import ProgressBar from './wizard/ProgressBar'
 import EstimatedPreview from './wizard/EstimatedPreview'
@@ -128,12 +129,16 @@ export default function CreditWizard({ onVerHistorial }) {
       precioFinal: loteInfo.precio,
       zonaLote: loteInfo.zona
     }))
+    // Track inicio de simulación
+    trackSimulacionIniciada(loteInfo.codigo)
     setCurrentStep(0) // Ir a Step 1
     setTimeout(scrollToTop, 150)
   }
 
   // Handler para saltar selección de lote
   const handleSkipLotSelection = () => {
+    // Track inicio de simulación sin lote
+    trackSimulacionIniciada(null)
     setCurrentStep(0) // Ir directamente a Step 1
     setTimeout(scrollToTop, 150)
   }
@@ -148,9 +153,20 @@ export default function CreditWizard({ onVerHistorial }) {
   // Navegación
   const handleNext = () => {
     if (currentStep < 2) {
+      // Track paso completado antes de avanzar
+      trackWizardStepCompleted(currentStep + 1, {
+        lote: loteSeleccionado?.codigo,
+        precio: formData.precioFinal,
+      })
       setCurrentStep(currentStep + 1)
       setTimeout(scrollToTop, 150)
     } else {
+      // Track paso 3 completado antes de calcular
+      trackWizardStepCompleted(3, {
+        lote: loteSeleccionado?.codigo,
+        precio: formData.precioFinal,
+        plazo: formData.plazoMeses,
+      })
       // Iniciar cálculo
       startCalculation()
     }
@@ -194,6 +210,16 @@ export default function CreditWizard({ onVerHistorial }) {
             setResultado(resultadoSimulacion)
             setIsCalculating(false)
             setShowResults(true)
+
+            // Track simulación completada
+            trackSimulacionCompletada({
+              folio: resultadoSimulacion.folio,
+              montoCredito: formData.precioFinal - formData.enganche,
+              plazoMeses: formData.plazoMeses,
+              scoreRiesgo: resultadoSimulacion.scoreRiesgo,
+              tir: resultadoSimulacion.tir,
+              lote: loteSeleccionado?.codigo,
+            })
           }, 500)
           return 100
         }
