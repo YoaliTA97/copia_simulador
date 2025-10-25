@@ -69,16 +69,16 @@ export default function HeroSection({ onAgendarDemo, onNavigate }) {
               </span>
             </motion.div>
 
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
-              Reduce el análisis de
-              <span className="block glow-text mt-2">
-                4 semanas a 15 minutos
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+              Simulador Financiero Inmobiliario
+              <span className="block glow-text mt-2 text-3xl md:text-4xl lg:text-5xl">
+                Analiza Créditos Hipotecarios en 15 Minutos
               </span>
             </h1>
 
             <p className="text-xl md:text-2xl text-industrial-300 mb-8 leading-relaxed">
-              Simula viabilidad financiera de terrenos, casas y torres con modelo de riesgo crediticio,
-              proyecciones de ROI y documentos PDF profesionales. Instantáneo.
+              Calcula TIR, VAN, DTI y riesgo crediticio para terrenos, casas y desarrollos en México.
+              Modelo profesional con integración INFONAVIT, FOVISSSTE e IMSS.
             </p>
 
             {/* Métricas Inline */}
