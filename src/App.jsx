@@ -21,6 +21,16 @@ const TerminosCondiciones = lazy(() => import('./components/pages/TerminosCondic
 const AvisoPrivacidad = lazy(() => import('./components/pages/AvisoPrivacidad'))
 const PoliticasUso = lazy(() => import('./components/pages/PoliticasUso'))
 
+// Guías SEO (Blog de contenido)
+const GuiaTIR = lazy(() => import('./components/pages/GuiaTIR'))
+const GuiaVAN = lazy(() => import('./components/pages/GuiaVAN'))
+const GuiaDTI = lazy(() => import('./components/pages/GuiaDTI'))
+const GuiaAmortizacion = lazy(() => import('./components/pages/GuiaAmortizacion'))
+const GuiaEnganche = lazy(() => import('./components/pages/GuiaEnganche'))
+const GuiaFOVISSSTE = lazy(() => import('./components/pages/GuiaFOVISSSTE'))
+const GuiaCiudades = lazy(() => import('./components/pages/GuiaCiudades'))
+const GuiaTasas = lazy(() => import('./components/pages/GuiaTasas'))
+
 // Loading component para Suspense
 const Loading = () => (
   <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 flex items-center justify-center">
@@ -148,6 +158,79 @@ function App() {
   //   )
   // }
   // ========== FIN BLOG ELIMINADO ==========
+
+  // GUÍAS SEO (públicas, sin login requerido)
+  if (currentView === 'guia-tir') {
+    return (
+      <Suspense fallback={<Loading />}>
+        <GuiaTIR onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </Suspense>
+    )
+  }
+
+  if (currentView === 'guia-van') {
+    return (
+      <Suspense fallback={<Loading />}>
+        <GuiaVAN onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </Suspense>
+    )
+  }
+
+  if (currentView === 'guia-dti') {
+    return (
+      <Suspense fallback={<Loading />}>
+        <GuiaDTI onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </Suspense>
+    )
+  }
+
+  if (currentView === 'guia-tabla-amortizacion') {
+    return (
+      <Suspense fallback={<Loading />}>
+        <GuiaAmortizacion onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </Suspense>
+    )
+  }
+
+  if (currentView === 'guia-enganche-terreno') {
+    return (
+      <Suspense fallback={<Loading />}>
+        <GuiaEnganche onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </Suspense>
+    )
+  }
+
+  if (currentView === 'guia-fovissste-terreno') {
+    return (
+      <Suspense fallback={<Loading />}>
+        <GuiaFOVISSSTE onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </Suspense>
+    )
+  }
+
+  if (currentView === 'guia-mejores-ciudades-terrenos') {
+    return (
+      <Suspense fallback={<Loading />}>
+        <GuiaCiudades onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </Suspense>
+    )
+  }
+
+  if (currentView === 'guia-tasas-interes-terreno') {
+    return (
+      <Suspense fallback={<Loading />}>
+        <GuiaTasas onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </Suspense>
+    )
+  }
 
   // PÁGINAS LEGALES Y DOCUMENTACIÓN (públicas, sin login requerido)
   if (currentView === 'terminos') {

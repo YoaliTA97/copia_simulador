@@ -25,8 +25,8 @@ export default function GuiaTIR({ onNavigate }) {
         <meta property="og:type" content="article" />
       </Helmet>
 
-      <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 py-20 px-4">
-        <div className="max-w-4xl mx-auto">
+      <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 industrial-grid py-12">
+        <div className="max-w-4xl mx-auto px-4">
           {/* Back Button */}
           <button
             onClick={() => onNavigate('simulador')}

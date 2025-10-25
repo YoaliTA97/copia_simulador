@@ -30,6 +30,17 @@ export default function Footer({ onNavigate }) {
     // { name: 'Teseo Data Lab', view: 'teseo' } // ELIMINADO
   ]
 
+  const guiasLinks = [
+    { name: 'Cómo Calcular TIR', view: 'guia-tir' },
+    { name: 'Cómo Calcular VAN', view: 'guia-van' },
+    { name: 'Qué es el DTI', view: 'guia-dti' },
+    { name: 'Tabla de Amortización', view: 'guia-tabla-amortizacion' },
+    { name: 'Enganche Terreno', view: 'guia-enganche-terreno' },
+    { name: 'Crédito FOVISSSTE', view: 'guia-fovissste-terreno' },
+    { name: 'Mejores Ciudades', view: 'guia-mejores-ciudades-terrenos' },
+    { name: 'Mejores Tasas', view: 'guia-tasas-interes-terreno' }
+  ]
+
   return (
     <footer className="bg-industrial-950 border-t border-industrial-800 mt-auto">
       <div className="max-w-7xl mx-auto px-4 py-12">
@@ -160,7 +171,7 @@ export default function Footer({ onNavigate }) {
             </ul>
 
             <h4 className="text-white font-semibold mb-4 text-sm">Recursos</h4>
-            <ul className="space-y-2">
+            <ul className="space-y-2 mb-6">
               {resourceLinks.map((link) => (
                 <li key={link.name}>
                   {link.view ? (
@@ -178,6 +189,20 @@ export default function Footer({ onNavigate }) {
                       {link.name}
                     </a>
                   )}
+                </li>
+              ))}
+            </ul>
+
+            <h4 className="text-white font-semibold mb-4 text-sm">Guías Financieras</h4>
+            <ul className="space-y-2">
+              {guiasLinks.map((link) => (
+                <li key={link.name}>
+                  <button
+                    onClick={() => onNavigate?.(link.view)}
+                    className="text-industrial-400 text-sm hover:text-teseo-400 transition-colors text-left"
+                  >
+                    {link.name}
+                  </button>
                 </li>
               ))}
             </ul>
