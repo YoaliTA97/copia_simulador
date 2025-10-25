@@ -3,21 +3,34 @@
  * Landing page + Simulador de Crédito con gestión de simulaciones
  */
 
-import { useState } from 'react'
+import { useState, lazy, Suspense } from 'react'
 import Navbar from './components/layout/Navbar'
 import Footer from './components/layout/Footer'
-import LoginScreen from './components/auth/LoginScreen'
-// import HomePage from './components/pages/HomePage' // ELIMINADO - Ya no se usa
+
+// Componentes críticos cargados inmediatamente
 import DatapineLanding from './components/pages/DatapineLanding'
-// import DatapineServices from './components/pages/DatapineServices' // ELIMINADO
-import ContractCheckout from './components/pages/ContractCheckout'
-import ManualUsuario from './components/pages/ManualUsuario'
-import MainDashboard from './components/pages/MainDashboard'
-import SimulacionesDashboard from './components/simulaciones/SimulacionesDashboard'
-import SolicitudesCredito from './components/solicitudes/SolicitudesCredito'
-import TerminosCondiciones from './components/pages/TerminosCondiciones'
-import AvisoPrivacidad from './components/pages/AvisoPrivacidad'
-import PoliticasUso from './components/pages/PoliticasUso'
+
+// Lazy loading para componentes no críticos
+const LoginScreen = lazy(() => import('./components/auth/LoginScreen'))
+const ContractCheckout = lazy(() => import('./components/pages/ContractCheckout'))
+const ManualUsuario = lazy(() => import('./components/pages/ManualUsuario'))
+const MainDashboard = lazy(() => import('./components/pages/MainDashboard'))
+const SimulacionesDashboard = lazy(() => import('./components/simulaciones/SimulacionesDashboard'))
+const SolicitudesCredito = lazy(() => import('./components/solicitudes/SolicitudesCredito'))
+const TerminosCondiciones = lazy(() => import('./components/pages/TerminosCondiciones'))
+const AvisoPrivacidad = lazy(() => import('./components/pages/AvisoPrivacidad'))
+const PoliticasUso = lazy(() => import('./components/pages/PoliticasUso'))
+
+// Loading component para Suspense
+const Loading = () => (
+  <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 flex items-center justify-center">
+    <div className="text-center">
+      <div className="w-16 h-16 border-4 border-teseo-500 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
+      <p className="text-industrial-300">Cargando...</p>
+    </div>
+  </div>
+)
+
 // ========== GUÍAS DE SERVICIOS - TODAS ELIMINADAS ==========
 // Guías de Servicios Datalpine - ELIMINADAS
 // import AnalisisMercadoGuide from './components/pages/AnalisisMercadoGuide'
@@ -139,47 +152,47 @@ function App() {
   // PÁGINAS LEGALES Y DOCUMENTACIÓN (públicas, sin login requerido)
   if (currentView === 'terminos') {
     return (
-      <>
+      <Suspense fallback={<Loading />}>
         <TerminosCondiciones onNavigate={handleNavigate} />
         <Footer onNavigate={handleNavigate} />
-      </>
+      </Suspense>
     )
   }
 
   if (currentView === 'aviso-privacidad') {
     return (
-      <>
+      <Suspense fallback={<Loading />}>
         <AvisoPrivacidad onNavigate={handleNavigate} />
         <Footer onNavigate={handleNavigate} />
-      </>
+      </Suspense>
     )
   }
 
   if (currentView === 'politicas-uso') {
     return (
-      <>
+      <Suspense fallback={<Loading />}>
         <PoliticasUso onNavigate={handleNavigate} />
         <Footer onNavigate={handleNavigate} />
-      </>
+      </Suspense>
     )
   }
 
   if (currentView === 'manual-usuario') {
     return (
-      <>
+      <Suspense fallback={<Loading />}>
         <ManualUsuario onNavigate={handleNavigate} />
         <Footer onNavigate={handleNavigate} />
-      </>
+      </Suspense>
     )
   }
 
   // CONTRACT CHECKOUT (vista pública sin login)
   if (currentView === 'contract-checkout') {
     return (
-      <>
+      <Suspense fallback={<Loading />}>
         <ContractCheckout onNavigate={handleNavigate} />
         <Footer onNavigate={handleNavigate} />
-      </>
+      </Suspense>
     )
   }
 
@@ -225,7 +238,11 @@ function App() {
 
   // LOGIN SCREEN
   if (currentView === 'login' && !currentUser) {
-    return <LoginScreen onLogin={handleLogin} onBack={() => setCurrentView('simulador')} />
+    return (
+      <Suspense fallback={<Loading />}>
+        <LoginScreen onLogin={handleLogin} onBack={() => setCurrentView('simulador')} />
+      </Suspense>
+    )
   }
 
   // Si no hay usuario, mostrar Simulador (página principal)
@@ -249,27 +266,31 @@ function App() {
       />
 
       <main className="flex-1">
-        {currentView === 'dashboard' && (
-          <MainDashboard
-            onNavigate={handleNavigate}
-            currentUser={currentUser}
-          />
-        )}
+        <Suspense fallback={<Loading />}>
+          {currentView === 'dashboard' && (
+            <MainDashboard
+              onNavigate={handleNavigate}
+              currentUser={currentUser}
+            />
+          )}
 
-        {currentView === 'simulator' && <SimulacionesDashboard />}
+          {currentView === 'simulator' && <SimulacionesDashboard />}
 
-        {currentView === 'history' && <SimulacionesDashboard />}
+          {currentView === 'history' && <SimulacionesDashboard />}
 
-        {currentView === 'solicitudes' && (
-          <SolicitudesCredito
-            onNuevaSolicitud={() => handleNavigate('simulator')}
-          />
-        )}
+          {currentView === 'solicitudes' && (
+            <SolicitudesCredito
+              onNuevaSolicitud={() => handleNavigate('simulator')}
+            />
+          )}
+        </Suspense>
 
         {/* Páginas legales dentro de la app logeada */}
-        {currentView === 'terminos' && <TerminosCondiciones onNavigate={handleNavigate} />}
-        {currentView === 'aviso-privacidad' && <AvisoPrivacidad onNavigate={handleNavigate} />}
-        {currentView === 'politicas-uso' && <PoliticasUso onNavigate={handleNavigate} />}
+        <Suspense fallback={<Loading />}>
+          {currentView === 'terminos' && <TerminosCondiciones onNavigate={handleNavigate} />}
+          {currentView === 'aviso-privacidad' && <AvisoPrivacidad onNavigate={handleNavigate} />}
+          {currentView === 'politicas-uso' && <PoliticasUso onNavigate={handleNavigate} />}
+        </Suspense>
       </main>
 
       <Footer onNavigate={handleNavigate} />

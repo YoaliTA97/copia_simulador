@@ -8,18 +8,15 @@
     "dev:simulador": "copy index.simulador.html index.html && vite --mode simulador --config vite.config.modes.js",
     "dev:datalpine": "copy index.datalpine.html index.html && vite --mode datalpine --config vite.config.modes.js",
     "dev:teseo": "copy index.teseo.html index.html && vite --mode teseo --config vite.config.modes.js",
-
     "build": "vite build",
     "build:simulador": "vite build --mode simulador --config vite.config.modes.js",
     "build:datalpine": "vite build --mode datalpine --config vite.config.modes.js",
     "build:teseo": "vite build --mode teseo --config vite.config.modes.js",
     "build:all": "npm run build:simulador && npm run build:datalpine && npm run build:teseo",
-
     "preview": "vite preview",
     "preview:simulador": "vite preview --outDir dist/simulador --port 4173",
     "preview:datalpine": "vite preview --outDir dist/datalpine --port 4174",
     "preview:teseo": "vite preview --outDir dist/teseo --port 4175",
-
     "lint": "eslint ."
   },
   "dependencies": {
@@ -64,6 +61,7 @@
     "react": "^19.1.0",
     "react-day-picker": "8.10.1",
     "react-dom": "^19.1.0",
+    "react-helmet-async": "^2.0.5",
     "react-hook-form": "^7.56.3",
     "react-markdown": "^10.1.0",
     "react-resizable-panels": "^3.0.2",
@@ -87,6 +85,7 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.19",
     "globals": "^16.0.0",
+    "rollup-plugin-visualizer": "^6.0.5",
     "tw-animate-css": "^1.2.9",
     "vite": "^6.3.5"
   },
