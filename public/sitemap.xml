@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+<!-- Landing Principal del Simulador Financiero -->
+<url>
+  <loc>https://datalpine.mx/simulador</loc>
+  <lastmod>2025-10-24</lastmod>
+  <changefreq>weekly</changefreq>
+  <priority>1.0</priority>
+</url>
+
+<!-- Manual de Usuario (Contenido SEO clave) -->
+<url>
+  <loc>https://datalpine.mx/manual-usuario</loc>
+  <lastmod>2025-10-24</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.8</priority>
+</url>
+
+<!-- Páginas Legales (Credibilidad + E-A-T para Google) -->
+<url>
+  <loc>https://datalpine.mx/terminos</loc>
+  <lastmod>2025-10-24</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.3</priority>
+</url>
+
+<url>
+  <loc>https://datalpine.mx/aviso-privacidad</loc>
+  <lastmod>2025-10-24</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.3</priority>
+</url>
+
+<url>
+  <loc>https://datalpine.mx/politicas-uso</loc>
+  <lastmod>2025-10-24</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.3</priority>
+</url>
+
+<!-- Nota: Este sitemap se actualizará automáticamente cuando agregues:
+     - Blog de contenido SEO
+     - Guías de calculadoras (TIR, VAN, DTI)
+     - Páginas de recursos
+
+     Para actualización automática, ejecuta: npm run generate:sitemap
+-->
+
+</urlset>

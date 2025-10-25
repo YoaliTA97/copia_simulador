@@ -1,0 +1,1670 @@
+Desarrollo de Producto
+
+---
+
+### Precios del Inventario
+
+Índice
+
+---
+
+Resumen Ejecutivo
+
+1 Introducción
+
+2 Metodología
+
+2.1 Fuente de Datos
+2.2 Herramientas Analíticas
+2.3 Proceso de Recopilación y Análisis
+2.4 Limitaciones del Estudio
+
+3 Visión General del Mercado
+
+4 Análisis Demográfico 
+
+5 Perspectiva Inmobiliaria 
+
+Introducción
+
+5.1 Volumen de Ventas
+5.2 Número Total de Ventas 
+5.3 Diferencial de Precio de Lista-Precio de Venta
+5.4 Cantidad de Ventas
+5.5 Precio Promedio de Venta de Condominios (USD)
+5.6 Ventas Generales por Regiones Primarias
+5.7 Ventas por Rango de Precio
+5.8 Inventario por Rango de Precio
+
+6 Oferta, Segmentación y Competencia
+
+Introducción
+
+6.1 El Dinamismo de Oferta en Puerto Vallarta
+6.2 El Dinamismo de Oferta en Bahía de Banderas
+6.3 Desglosando el Mercado Inmobiliario de Zona Metropolitana de Puerto Vallarta: Precios Promedio por Percentiles.
+6.3.1 Clasificación de Mercado para una Mejor Comprensión
+6.4 Un vistazo al análisis general: Distribución de segmentos en el Mercado Inmobiliario de Departamentos de la ZM de Puerto Vallarta
+6.5 Cambios en Oferta - Departamentos
+
+7 Identificación de Cliente Potencial
+
+Introducción
+
+Identificación de características demográficas claves en el mercado extranjero
+
+7.1 Estados Unidos de América
+7.1.1 Preferencia de Producto
+7.1.2 Cliente potencial Estadounidense
+7.1.3 Estadísticas de empleo y ocupaciones salariales
+
+7.2 Canáda
+7.2.1 Identificación de características demográficas clave
+7.2.2 Cliente potencial Canadiense
+7.2.3 Estadísticas de empleo y ocupaciones salariales
+
+Identificación de características demográficas claves en el mercado nacional
+
+7.3 México
+7.3.1 Identificación de características demográficas clave
+7.3.2 Cliente potencial Canadiense
+7.3.3 Estadísticas de empleo y ocupaciones salariales
+
+8 Análisis de la Competencia
+
+Introducción
+
+8.1 Karuma Costa Living
+
+8.2 Alana Wellness Living
+
+8.3 D’Toscana - Nuevo Vallarta
+
+8.4 Vitania Residencial - Nuevo Vallarta
+
+8.5 Iyari  - Nuevo Vallarta
+
+8.6 Matriz Amenidades de Competencia
+
+9 Optimización de Producto
+
+Introducción
+
+9.1 Tendencias de colores
+9.1.1 Combinación con gama de colores en tendencia
+9.1.2 Visualización de Recomendaciones Cromáticas mediante Renders
+
+9.2 Optimización palabras clave (ADS y Anuncios)
+9.2.1 Palabras clave: Amenidades
+9.2.2 Palabras clave: Adjetivos calificativos
+
+Cierre
+
+Disclaimer
+
+---
+
+# Resumen Ejecutivo
+
+Este reporte analiza las dinámicas actuales del mercado inmobiliario en Puerto Vallarta y Bahía de Banderas, enfocándose en desarrollos de condominios premium dirigidos a compradores de alto poder adquisitivo. A través de un análisis exhaustivo de datos sociodemográficos, tendencias de mercado y un estudio detallado de la oferta y competencia, se identifican las siguientes oportunidades clave:
+
+## **Dinamismo Creciente en el Mercado Premium:**
+
+(Apartado 5. Perspectiva Inmobiliaria y Apartado 6. Oferta, Segmentación y Competencia)
+
+Bahía de Banderas está experimentando un crecimiento sostenido en la oferta y demanda de propiedades de lujo, impulsado principalmente por nuevos desarrollos y precios competitivos en los últimos años, representando el 45% del volumen de ventas en 2024 en comparación con Puerto Vallarta. Se espera que en los próximos dos años este mercado inmobiliario guíe la tendencia de oferta e iguale en ventas a su homónimo del sur, Puerto Vallarta.
+
+- El segmento con propiedades inferiores a **USD $250,000** muestra una baja participación, representando una oportunidad estratégica para captar y fidelizar clientes.
+- Propiedades entre **USD $250,000 y USD $500,000** tienen alta oferta y demanda, el cual seguirá siendo un mercado clave y competitivo en los próximos años.
+- La concentración de desarrollos en la zona, en este rango de precios (**USD $250,000 - USD $499,000**), podría representar un riesgo latente al saturar el mercado , ya que intensifica la competencia en la región y, específicamente, en **Puerto Vallarta.**
+- La Competencia Clave se encuentra en desarrollos como -**Karuma Costa Living y Alana Wellness Living-**, por citar algunos, ofrecen propiedades similares en términos de rangos de precios y ubicación a Le Curve, lo que genera una competencia feroz. Para contrarrestar esto, es necesario implementar estrategias de diferenciación claras.
+
+## **Segmentación Estratégica de Compradores:**
+
+(Apartado 7. Identificación de Cliente Potencial)
+
+Los compradores potenciales incluyen tanto residentes nacionales como extranjeros. 
+
+- **Compradores Nacionales**
+    - **Principales estados de origen:**
+        - Jalisco
+        - Nayarit
+        - Aguascalientes
+    - **Perfil demográfico:**
+        - Género: 60.1% hombres.
+        - Edad: Entre 45 y 54 años.
+- **Compradores Extranjeros**
+    - **Estados Unidos:**
+        - Principales estados de origen: California, Oregón, Texas.
+        - Perfil: 58% hombres, entre 35 y 44 años.
+        - 32.4% están interesados en adquirir condominio.
+    - **Canadá:**
+        - Principales provincias de origen: Ontario, Columbia Británica.
+        - Perfil: 57% hombres, entre 45 y 54 años.
+        - 45% están interesados en adquirir un condominio.
+
+Los usuarios extranjeros (25-44 años) están generan tráfico hacia las páginas inmobiliarias que los jubilados, desafiando la expectativa de mayor interés en viviendas debido a los desafíos hipotecarios en sus países de origen. Sin embargo , el adulto mayor sigue representando gran parte de las transacciones inmobiliarias en la región.
+
+## **Optimización de Producto:**
+
+(Apartado 8. Análisis de la Competencia y Apartado 9. Optimización de Producto)
+
+Las torres de condominios de Le Curve están posicionadas estratégicamente para captar la atención de este segmento, ya que su ubicación privilegiada las hace competitivas dentro del mercado.
+
+- El listado de amenidades existentes en los desarrollos de Le Curve tiene una oferta muy buena y equilibrada en cuanto a amenidades esenciales y recreativas, pero existen oportunidades significativas para optimizar servicios clave y ampliar las opciones de lujo y tecnología con respecto a la Competencia:
+    - Área de Yoga y Meditación
+    - Fire Pits
+    - Área de Picnic y Asadores
+    - Espacios CoWorking
+    - Parque Acuático (Resbaladilla, Tobogán,Juegos,etc.)
+- **La tendencia en colores** para condominios presenta 9 colores sugeridos (Grounded, Sunbleached, Chartreuse, Rain Cloud, Clove, Malabar, Bosc Pear, White Snow y Mauve Finary). Cada tono se selecciona por su potencial para realzar características estéticas, adaptándose a diversos estilos decorativos.
+- **Optimización de Palabras Clave para ADS y Anuncios**
+    - Se subraya la importancia de amenidades tanto en espacios exteriores como interiores (piscina, estacionamiento, terraza, aire acondicionado, gimnasio) como elementos diferenciadores en la promoción.
+    - El adjetivo “Nuevo” , “Grande”, “Espacioso”, “Abierto” , “Perfecto” resalta en la comunicación, evocando la experiencia de mudarse a un espacio moderno, lujoso y listo para habitar, lo que contribuye a crear una imagen positiva y actualizada del producto.
+
+Estas mejoras no solo aumentarían el valor percibido de las propiedades, sino que también podrían reducir los tiempos de venta y atraer a un público más diverso. Aprovechar estas áreas de oportunidad generaría diferenciadores clave frente a la competencia directa.
+
+---
+
+# 1 Introducción
+
+En un sector donde la información precisa define el éxito, el análisis de datos se ha convertido en la brújula que orienta las decisiones estratégicas en el mercado inmobiliario. En este contexto, nos enorgullece presentar un informe desarrollado exclusivamente para **Grupo Splash**, en colaboración con **Datalpine - Teseo DataLab**, una empresa con más de 20 años de experiencia en el sector.
+
+Este análisis, respaldado por más de 3 millones de puntos de datos provenientes de 50 bases de datos primarias, proporciona una visión integral del mercado inmobiliario de la **Zona Metropolitana de Puerto Vallarta**. Reconocida por su atractivo turístico y acelerado desarrollo, esta región, con un enfoque particular en la localidad de **Nuevo Nayarit**, es el eje central del estudio.
+
+El reporte aborda temas fundamentales para la planificación estratégica, como la dinámica histórica de oferta y demanda, los niveles de saturación del mercado, los rangos de precios y las oportunidades de inversión. Además, identifica clientes potenciales tanto nacionales como internacionales y analiza factores clave como la optimización de productos inmobiliarios y la dinámica de precios que influyen en las decisiones de compra.
+
+Más allá de evaluar la posición actual del mercado, este informe identifica áreas de oportunidad específicas para los condominios de **Grupo Splash** y presenta estrategias prácticas para maximizar el valor de sus proyectos. Desde un análisis exhaustivo de la competencia hasta recomendaciones para optimizar productos, este documento se posiciona como una herramienta indispensable para garantizar el éxito en un mercado en constante evolución.
+
+A continuación, exploraremos en detalle los hallazgos más relevantes y cómo estos pueden traducirse en ventajas competitivas tanto para **Grupo Splash**, como para **Le Curve**, uno de sus desarrollos estratégicos clave. Este análisis está diseñado para fortalecer las oportunidades de ambos, maximizando el impacto en el mercado y asegurando su posición competitiva en el sector inmobiliario.
+
+# 2 Metodología
+
+La elaboración de este reporte se basó en un enfoque metodológico riguroso, diseñado para garantizar la precisión y relevancia de los hallazgos presentados. A continuación, se detallan los principales elementos de la metodología aplicada:
+
+### **2.1 Fuentes de Datos**
+
+- **Bases de Datos del Mercado Inmobiliario:** Se utilizaron registros actualizados de plataformas especializadas en bienes raíces, incluyendo portales inmobiliarios, datos de asociaciones inmobiliarias y bases de datos locales.
+- **Estudios Demográficos:** Información proveniente del INEGI, IIEG, El Sistema Nacional de Información e Indicadores de Vivienda (SNIIV) y estadísticas locales para analizar características poblacionales y patrones de consumo.
+- **Análisis Comparativo de la Competencia:** Evaluación de ofertas de desarrollos similares en Nuevo Nayarit , Bahía de Banderas y Puerto Vallarta, con énfasis en precios, ubicación y características.
+
+### **2.2 Herramientas Analíticas**
+
+- **Análisis Estadístico:** Uso de herramientas avanzadas como Excel y Python para procesar grandes volúmenes de datos, identificar tendencias y calcular indicadores clave.
+- **Modelos de Visualización:** Implementación de gráficos y matrices que faciliten la interpretación de datos.
+- **Técnicas de Geolocalización:** Aplicación de software de mapeo para evaluar la accesibilidad y conectividad de los desarrollos en la región.
+
+---
+
+### **2.3 Proceso de Recopilación y Análisis**
+
+- **Identificación de Objetivos:**Determinar las preguntas clave que el reporte debe responder para apoyar decisiones estratégicas.
+- **Recopilación de Datos:**Consolidación de información relevante de fuentes primarias y secundarias.
+- **Validación de Información:**Verificación de consistencia y precisión mediante cruces de datos y consultas con expertos locales.
+- **Interpretación de Resultados:**Análisis detallado de los datos para extraer insights accionables, incluyendo comparativas y proyecciones.
+
+---
+
+### **2.4 Limitaciones del Estudio**
+
+Aunque se adoptó un enfoque exhaustivo, algunas limitaciones incluyen:
+
+- **Disponibilidad de Datos:**Algunas fuentes no proporcionan información en tiempo real, lo que puede influir en la actualidad de ciertos análisis.
+- **Factores Externos:**Cambios en la economía global o local pueden afectar las tendencias proyectadas.
+- **Geográfica:** El análisis se enfoca en la Zona Metropolitana de Puerto Vallarta , que incluye el municipio de Puerto Vallarta y Bahía de Banderas.
+
+---
+
+**Nota:** La metodología fue diseñada para garantizar que este reporte sea una herramienta confiable para la toma de decisiones estratégicas en el sector inmobiliario.
+
+# 3 Visión General de Mercado
+
+- 📍 **Región: Zona Metropolitana de Puerto Vallarta** 
+👩‍👩‍👧‍👧 **Población:** 614,711 habitantes                 
+****🏘️**Vivienda Total:**  141,781 viviendas
+****🎯 **Oferta Abril 2025:** 3,257 Condominios
+💲**Precio Promedio condominios :** MXN $9,880,000.00
+    
+    
+
+# **4 Análisis Demográfico**
+
+El mercado interestatal de la *Zona Metropolitana de Puerto Vallarta* se compone de 2 municipios, Puerto Vallarta, Jalisco y Bahía de Banderas, Nayarit. Es importante destacar que es la única área Metropolitana del estado con un municipio que no es de Jalisco. 
+
+Esta distribución poblacional está compuesta en 2024 por:
+
+- Bahía de Banderas (240,556 habitantes)
+- Puerto Vallarta (374,155 habitantes )
+
+![img75.jpg](attachment:c1fe0e5d-4628-4c2a-862f-1903ed2cf8f4:img75.jpg)
+
+Dicha zona ha experimentado un crecimiento poblacional significativo en los últimos años. Se estima en la proyección poblacional que la población alcance los 650,000 habitantes en 2030. Esta tendencia seguirá marcando la pauta para las próximas décadas indicando una tendencia hacia una **creciente demanda de viviendas en la región**.
+
+# 5 Perspectiva Inmobiliaria
+
+## Introducción
+
+El mercado inmobiliario de la zona metropolitana de Puerto Vallarta ha mostrado una disminución en su volumen de ventas durante 2024, influenciado por factores como el contexto electoral en México y EE.UU.. Aunque el número de ventas ha caído, los precios de los condominios han seguido en ascenso mostrando la solidez . A continuación se muestra cómo estos cambios reflejan una reconfiguración del mercado inmobiliario.
+
+## 5.1 Volumen de Ventas
+
+En 2024, el mercado inmobiliario de la zona metropolitana ha visto disminuido su volumen de ventas en comparación a años previos . Si observamos el gráfico , en 2024, el volumen de ventas decreció.
+
+![image.png](attachment:d4530269-0dc0-42f2-a991-2f0f35c9e423:image.png)
+
+El sector inmobiliario continúa presentando señales de estabilidad cinco años después de la reducción en la actividad ocasionada por la contingencia sanitaria del COVID-19. Se prevé que, para 2025, la tendencia en el volumen total de ventas, como se observa en la línea roja, pronóstica que  mantenga el volumen actual , reflejando así el valor del mercado que ha ganado los últimos años la región. Es importante mencionar que 2024 fue un año electoral tanto en México como en Estados Unidos, lo que ha influido en la prudencia de los inversores al momento de realizar nuevas adquisiciones.
+
+## 5.2 Número Total de Ventas
+
+![image.png](attachment:50fa0d5b-c3d3-49b7-9ae0-e671baca8d6c:image.png)
+
+En correlación al punto anterior, el número total de ventas concretadas mostró una disminución en comparación con 2023, un año que ya registraba una caída del 16% frente a 2022. Un aspecto relevante a considerar es que aproximadamente el **50% del inventario actual** en la región se encuentra en etapas de **preventa** o **fases de construcció**n. Esta situación ha llevado a que los clientes eleven sus estándares antes de realizar una compra, buscando garantizar una mayor certezas en sus inversiones.
+
+## 5.3 Diferencial de Precio de Lista-Precio de Venta
+
+Actualmente, la brecha entre el precio por el que se cotiza una propiedad y el precio por el que se vende es del 6%, lo que significaba que los compradores se ajustan más al solicitado. Dicho porcentaje aumentó y corta la racha de 4 años consecutivos a la baja .
+
+![image.png](attachment:f4dc2415-8cc5-4f71-82dc-2939179b0de7:image.png)
+
+## 5.4 Cantidad de Ventas
+
+En 2024, la cantidad total de ventas representa el 45% dentro de la región de Bahía de Banderas , Nayarit mientras que se han reportado una disminución en Puerto Vallarta , Jalisco. Aún en 2019, el 35% del volumen de ventas se realizaron en la región de Bahía de Banderas, Nayarit., esto aumentando 10 puntos porcentuales en los últimos 6 años y fija la tendencia rumbo a esta región.
+
+![image.png](attachment:5f3494f1-6a00-49cd-b15f-5447e3b5b322:image.png)
+
+## 5.5 Precio Promedio de Venta de Condominios (USD)
+
+El condominio promedio se encuentra alrededor de los **USD $487,000** durante 2024, un **13.44%** más que el año anterior. 
+En los últimos años ha habido un aumento constante en los precios de venta de los inmuebles y sus apreciaciones , que a tasa anual crecen en promedio un **10.80%** desde 2020.
+
+![image.png](attachment:dad28c52-3162-4e2b-8504-589536deb899:image.png)
+
+## 5.6 Ventas Generales por Regiones Primarias
+
+![image.png](attachment:b1b16fd3-e07f-4b36-8af2-8742517666c7:image.png)
+
+Pero la tendencia no se está distribuyendo de manera uniforme. Cuando miramos dónde se han estado llevando a cabo las ventas , cada vez más, están ocurriendo fuera de Puerto Vallarta y dentro de Bahía de Banderas o áreas periféricas. Durante años, Este fue el líder del mercado, representando casi el 24% de todas las ventas en 2017. Pero desde entonces, el número de ventas ha disminuido, al igual que en las áreas de mercado más populares.  El norte (Bahía de Bandera) ha visto un resurgimiento en los últimos años, después de haber pasado desapercibida durante bastante tiempo. Últimamente se han construido torres de condominios, similar a lo ocurrido en la Zona Hotelera en la década anterior.
+
+## 5.7 Ventas por Rango de Precio
+
+El siguiente gráfico muestra cómo los rangos de precios de gama alta están aumentando, mientras que cada vez es más difícil encontrar propiedades en los rangos de precios menores a los **USD $100,000**.
+
+![image.png](attachment:21477986-f0dc-457a-8baa-4851bae24a80:image.png)
+
+La fuerte demanda de bienes raíces con precios que oscilan entre los **USD $250,000** y **USD $499,0000,** esto significa que probablemente veremos más de este tipo de propiedades en los próximos dos años.
+
+## 5.8 Inventario por Rango de Precio
+
+Actualmente, una gran parte del inventario de condominios se concentra en el rango de precios entre USD $251,000 y USD $500,000, representando el mayor rango con el 45% de la oferta total. Por otro lado, los mercados semipremium, con precios entre USD $501,000 y USD $750,000, abarcan un 27% de la oferta. En contraste, los mercados con precios inferiores a USD $100,000 representan 1% de la oferta, lo que los convierte en un segmento reducido y en vías de desaparición dentro del mercado inmobiliario de Puerto Vallarta.
+
+![image.png](attachment:4d28e389-3026-45cc-a9fd-11fe2b036603:image.png)
+
+# 6 Oferta, Segmentación y Competencia
+
+## Introducción
+
+Este informe ofrece una visión detallada del mercado inmobiliario en la Zona Metropolitana de Puerto Vallarta, enfocándose específicamente en la oferta de condominios para estimar un parámetro clave. A continuación, se analizan las dinámicas del mercado y el entorno donde se ubican los departamentos de Le Curve en Nuevo Vallarta. Se identifican los segmentos correspondientes a los condominios de las 3 torres, y se examinan los departamentos ofertados en el mercado inmobiliario para determinar sus características promedio.
+
+## 6.1 El Dinamismo de Oferta en Puerto Vallarta
+
+En diciembre de 2023, los precios promedio de los departamentos registraron un descenso del -2.3%, reflejando un dinamismo negativo en el mercado inmobiliario, posiblemente afectado por factores estacionales y una menor actividad comercial. En enero de 2024, se observó una desaceleración con un cambio del -0.39**%**, mientras que en febrero de 2024 los precios tuvieron un incremento moderado del 2.2%, esta subida a inicios del 2024 indica un mercado reaccionario a la economía en general.
+
+Durante los meses posteriores, los precios mostraron fluctuaciones debido a la finalización de nuevos proyectos y ajustes en la oferta y demanda. En general, el mercado mantuvo una tendencia estable y positiva hacia principios de 2025.
+
+![image.png](attachment:ba52af9e-02fd-40db-90f8-a8f1ff4b8983:image.png)
+
+## 6.2 El Dinamismo de Oferta en Bahía de Banderas
+
+![image.png](attachment:1801c901-6d37-46d2-bd7d-2081191816e0:image.png)
+
+La gráfica muestra las variaciones en los precios de los departamentos en el mercado inmobiliario de Bahía de Banderas. Similar al mercado de Puerto Vallarta, se observa que durante enero y la temporada vacacional de 2024, hay un repunte hasta junio que mostró su pico más alto, posiblemente debido a un aumento en el número de compradores extranjeros y nacionales durante esta temporada.
+Sin embargo, los precios se contraen en julio y agosto, con descensos del -0.3% y -0.2% respectivamente. Este comportamiento podría explicarse por el fin de la temporada vacacional, el inicio de la temporada calurosa en la región y una posible saturación temporal del mercado debido al aumento en la oferta de propiedades en la localidad. Posteriormente, se observa un repunte hacia el cierre del año, e inicia 2025 con una tendencia neutra pero alta.
+
+## **6.3 Desglosando el Mercado Inmobiliario de Zona Metropolitana de Puerto Vallarta: Precios Promedio por Percentiles**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/f909b75b-6a84-437b-aa43-b39749cbb286/image.png)
+
+Un percentil se refiere a un **porcentaje de valores que se encuentran por abajo o encima de un valor especificado**. En la práctica, si el puntaje de una prueba está dentro del percentil 50, significa que obtuvo un puntaje igual o menor al 50% de los datos. Ahora bien  es muy útil para entender cómo se distribuyen la oferta de precios. A continuación se presenta los puntos claves a destacar del gráfico:
+
+1.-**Identificación de Tendencias**: Muestra cómo varían los precios promedio en diferentes percentiles, lo que puede ayudar a identificar tendencias en el mercado. Los percentiles más bajos corresponden a propiedades más asequibles, mientras que los percentiles más altos podrían representar propiedades de lujo. Tan solo en Puerto Vallarta el 50% de los departamentos que se encuentran a la venta cuestan menos de $6,700,000 pesos. 
+
+## **Clasificación de Mercado para una Mejor Comprensión**
+
+Su propósito se fundamenta en proporcionar una visión clara y específica de los diferentes rangos de precios en el mercado inmobiliario, facilitando así la identificación de tendencias. Para lograrlo, el mercado se divide en segmentos,  que a su vez se dividen el subsegmentos de tres niveles, cada uno asignado a una letra que representa un rango de precios específico (E, D, C, B, A, S) . Una vez hecho , se fragmenta en  subsegmentos de tres niveles (1, 2, 3), para un análisis más detallado.  
+
+Para el caso del segmento L (de lujo) se divide este en 5 subclasificaciones más (L1, L2, L3, L+ y Elite)  
+
+La clasificación se realiza de la siguiente manera:
+
+**El Mercado E (<$1M)**
+
+- **E1 (Menor a $500 mil)**
+- **E2 ($500 mil-$750 mil)**
+- **E3 ($750 mil -$1M)**
+
+**El Mercado B ($2.5M-3.25M)**
+
+- **B1 ($2.5M -$2.75M)**
+- **B2 ($2.75M -$3M)**
+- **B3 ($3M -$3.25M)**
+
+**El Mercado D  ($1M-$1.75M)**
+
+- **D1 ($1M -$1.25M)**
+- **D2 ($1.25M -$1.5M)**
+- **D3 ($1.5M -$1.75M)**
+
+**El Mercado A  ($3.25M-$4M)**
+
+- **A1 ($3.25M -$3.5M)**
+- **A2 ($3.5M -$3.75)**
+- **A3 ($3.75M -$4M)**
+
+**El Mercado L ($12M->$22)**      
+
+- L1 (12M -14M)
+- L2 (14M -16M)
+- L3 (16M -18M)
+- L+ (18M -22M)
+- ELITE (Mayor a 22M)
+
+**El Mercado C ($1.75M-$2.5M)**
+
+- **C1 ($1.75M -$2M)**
+- **C2 ($2M -$2.25M)**
+- **C3 ($2.25M -$2.5M)**
+
+**El Mercado S  ($4M-$12M)**
+
+- S1 **(4M -6M)**
+- S2 **(6M -8M)**
+- S3 **(8M -12M)**
+
+## **6.4 Un Vistazo al Análisis General: Distribución de Segmentos en el Mercado Inmobiliario de Departamentos de la ZM de Puerto Vallarta**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/18c6adf1-d114-475e-9b53-b89536bea02e/image.png)
+
+## Segmento S [$4M-$12M]
+
+Los departamentos antes mencionadas se clasifican dentro del segmento “S” , los cuáles son departamentos con un costo entre los 4 Millones y 12 millones de pesos .  :Representa el 57.27% de la oferta total de departamentos de la Zona Metropolitana de Puerto Vallarta. 
+
+---
+
+## Segmento L [$12M-$22M+]
+
+Los departamentos antes mencionadas se clasifican en general dentro del segmento “L”los cuales son departamentos entre 12 Millones o más. Representa el 21.77% de la oferta total de departamentos de la Zona Metropolitana de Puerto Vallarta. 
+
+---
+
+## **6.5 Cambios en Oferta - Departamentos**
+
+**Presentamos en una temporalidad , los fluctuaciones en la oferta de propiedades en la siguiente matriz:**
+
+![image.png](attachment:b2444938-59ca-42b6-ba71-0eeade4e337c:image.png)
+
+| Subsegmentos | Febrero 2024 | Marzo 2024 | Abril 2024 | Mayo 2024 | Junio 2024 | Julio 2024 | Agosto 2024 | Septiembre 2024 | Octubre 2024 | Noviembre 2024 | Diciembre 2024 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Mercado S1 (**$4M -$6M)** | 227 | 249 | 243 | 246 | 234 | 239 | 244 | 254 | 263 | 279 | 289 |
+| Mercado S2 (**$6M -8M)** | 200 | 196 | 187 | 170 | 167 | 170 | 192 | 186 | 199 | 224 | 219 |
+| Mercado S3 (**$8M -$12M)** | 185 | 150 | 142 | 146 | 146 | 144 | 142 | 138 | 134 | 128 | 153 |
+| Mercado L1
+(**$12M -$14M)** | 25 | 23 | 22 | 25 | 25 | 26 | 26 | 27 | 27 | 25 | 27 |
+| Mercado L2
+(**$14M -$16M)** | 28 | 30 | 34 | 32 | 35 | 33 | 32 | 35 | 34 | 34 | 34 |
+
+---
+
+# 7 Identificación de Cliente Potencial
+
+## Introducción
+
+Dentro de esta sección, clasificaremos a los clientes en locales y foráneos, analizaremos aspectos como preferencias, tendencias y otros indicadores relevantes para la toma de decisiones.
+
+## Identificación de Características Demográficas Claves en el Mercado Extranjero
+
+## 7.1 Estados Unidos de América
+
+Para los clientes potenciales del norte, el país mexicano es el top número uno para la búsqueda de residencias en el continente Americano. Si bien , el interés para adquirir propiedades en México se mantiene estable , también los compradores estadounidenses se han concentrado en nuevos lugares como las Bahamas o las Islas Vírgenes.
+
+![output (17).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/77675d98-0e89-4077-9fa1-48e383ff1593/output_(17).png)
+
+Las características del cliente potencial americano que explora propiedades en México posee una edad principalmente entre los 35 a los 44 años de edad. Aproximadamente el 58% de ellos son hombres .
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/24e7a95d-78e8-413b-96a7-a0e048fa4de1/image.png)
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/3f21a125-bb41-4cf9-9dad-523092f740df/image.png)
+
+Las personas del grupo de edad menor a los 44 años están impulsando más tráfico a las páginas de bienes raíces en México que los jubilados. Aquellos de 55 años o más, quienes podrían estar interesados en adquirir una casa en zonas de clima cálido para su retiro, son superados en número por todos estos jóvenes usuarios.
+
+**Principales lugares de interés en México**
+
+- 1️⃣Puerto Vallarta, Jalisco
+- 2️⃣San Miguel de Allende, Guanajuato
+- 3️⃣Cabo San Lucas, Baja California Sur
+- 4️⃣Bahía de Banderas, Nayarit
+- 5️⃣Tulum, Quintana Roo
+- 6️⃣Mérida, Yucatán
+
+## 7.1.1 **Preferencia de Producto**
+
+Los estadounidenses interesados en adquirir viviendas en México , aproximadamente el 32.4% del interés son para condominios, lo que indica una distribución mayormente favorable en las preferencias de casas.
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/c00b216b-1d7b-4de0-b926-37dc3906c435/image.png)
+
+## 7.1.2 Cliente Potencial Estadounidense
+
+![WBu2N--nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-cliente-potencial-estadounidense-por-estado-nbsp- (2).png](attachment:0111836b-46b8-4c53-add0-cc02829780ad:92b940b0-77be-4280-b617-b5ba26176b27.png)
+
+La distribución de compradores foráneos de los Estados Unidos interesados en adquirir propiedades en Puerto Vallarta revela una diversidad geográfica destacada:
+
+- **Desde la costa oeste**, estados como **California** y Washington concentran una proporción significativa de compradores, probablemente atraídos por el clima cálido y las cómodas conexiones aéreas.
+- **Desde el suroeste**, estados como **Texas, Florida** reflejan un notable interés, quizás debido a su cercanía geográfica y a los lazos culturales con México.
+- **Otros estados**, como  **New York, Colorado**, **Arizona** también aportan compradores, lo que sugiere una atracción más generalizada hacia Puerto Vallarta. Este interés podría estar motivado por la reputación del destino como un refugio ideal, accesible y encantador.
+
+| N° | **Ciudad** | PP | Población | Index |
+| --- | --- | --- | --- | --- |
+| 1 | California | 10% | 39,538,223 | 1.19% |
+| 2 | Washington | 19% | 7,705,281 | 0.44% |
+| 3 | Texas | 5% | 29,145,505 | 0.44% |
+| 4 | Florida | 3% | 21,538,187 | 0.20% |
+| 5 | New York | 3% | 20,201,249 | 0.18% |
+| 6 | Colorado | 8% | 5,773,714 | 0.14% |
+| 7 | Oregon | 10% | 4,237,256 | 0.13% |
+| 8 | Arizona | 6% | 7,151,502 | 0.13% |
+| 9 | Idaho | 13% | 1,839,106 | 0.07% |
+| 10 | Minnesota | 4% | 5,706,494 | 0.07% |
+| 11 | South Dakota | 16% | 886,667 | 0.04% |
+| 12 | Illinois | 1% | 12,812,508 | 0.04% |
+| 13 | Nebraska | 3% | 1,961,504 | 0.02% |
+| 14 | Nevada | 2% | 3,104,614 | 0.02% |
+| 15 | Utah | 2% | 3,271,616 | 0.02% |
+| 16 | Wisconsin | 1% | 5,822,434 | 0.02% |
+| 17 | Missouri | 1% | 6,154,913 | 0.02% |
+| 18 | New Mexico | 2% | 2,117,522 | 0.01% |
+
+## 7.1.3 Estadísticas de Empleo y Ocupaciones Salariales
+
+Las ocupaciones con salarios anuales elevados, como ejecutivos, profesionales médicos y especialistas en tecnología, representan segmentos de alto valor. Estas profesiones suelen asociarse con estabilidad económica y preferencias por inmuebles exclusivos. Presentamos una tabla detallada para segmentar y entender a los clientes potenciales estadounidense.
+
+| **Ocupación** | **Número de Empleados** | **Salario Promedio Anual (USD)** |
+| --- | --- | --- |
+| Cirujanos Pediátricos | 1,180 | $449,320 |
+| Cardiólogos | 15,190 | $423,250 |
+| Cirujanos Ortopédicos (excepto Pediátricos) | 14,820 | $378,250 |
+| Radiólogos | 31,960 | $353,960 |
+| Cirujanos | 53,900 | $348,890 |
+| Cirujanos (Otros) | 26,370 | $343,990 |
+| Dermatólogos | 12,040 | $342,860 |
+| Anestesiólogos | 33,470 | $339,470 |
+| Cirujanos Orales y Maxilofaciales | 4,160 | $334,310 |
+| Atletas y Competidores Deportivos | 14,930 | $328,830 |
+| Oftalmólogos (excepto Pediátricos) | 11,530 | $312,120 |
+| Médicos de Emergencias | 35,100 | $306,640 |
+| Obstetras y Ginecólogos | 19,820 | $278,660 |
+| Neurólogos | 9,350 | $271,470 |
+| Médicos Patólogos | 11,020 | $270,560 |
+| Médicos | 716,950 | $263,840 |
+| Directores Generales | 211,230 | $258,900 |
+| Psiquiatras | 24,830 | $256,930 |
+| Pilotos de Líneas Aéreas | 93,670 | $250,050 |
+| Médicos Internistas Generales | 67,210 | $245,450 |
+| Ortodoncistas | 6,400 | $243,620 |
+| Médicos de Familia | 112,010 | $240,790 |
+| Prostodoncistas | 570 | $240,750 |
+| Enfermeros Anestesistas | 47,810 | $214,200 |
+| Pilotos y Ingenieros de Vuelo | 146,420 | $209,680 |
+| Pediatras Generales | 34,870 | $205,860 |
+| Dentistas Generales | 121,640 | $191,750 |
+| Gerentes de Sistemas Informáticos y Computación | 592,600 | $180,720 |
+| Abogados | 731,340 | $176,470 |
+| Gerentes Financieros | 787,340 | $174,820 |
+| Abogados y Secretarios Judiciales | 746,020 | $174,280 |
+| Gerentes de Ingeniería y Arquitectura | 207,800 | $172,290 |
+| Abogados, Jueces y Trabajadores Relacionados | 792,220 | $171,480 |
+| Gerentes de Ciencias Naturales | 96,520 | $169,120 |
+| Gerentes de Marketing | 368,940 | $166,410 |
+| Podólogos | 9,470 | $162,520 |
+| Gerentes de Marketing y Ventas | 944,820 | $161,040 |
+| Gerentes de Relaciones Públicas | 72,760 | $159,420 |
+| Físicos | 18,350 | $158,270 |
+| Gerentes de Ventas | 575,880 | $157,610 |
+| Científicos en Investigación Informática | 35,210 | $157,160 |
+| Astrónomos y  Físicos | 20,430 | $155,280 |
+| Gerentes de Operaciones Especializadas | 2,513,900 | $155,150 |
+| Gerentes de Recursos Humanos | 200,600 | $154,740 |
+| Psicólogos Industriales-Organizacionales | 1,030 | $154,380 |
+| Gerentes de Publicidad y Promoción | 20,630 | $152,620 |
+| Gerentes de Relaciones Públicas y Recaudación de Fondos | 104,570 | $151,570 |
+| Gerentes de Compensación y Beneficios | 18,690 | $150,940 |
+| Asesores Financieros Personales | 272,190 | $150,670 |
+| Ingenieros Petroleros | 20,390 | $148,590 |
+| Ingenieros de Hardware Informático | 82,660 | $147,770 |
+| Gerentes de Compras | 77,530 | $146,710 |
+| Gerentes Misceláneos | 589,750 | $146,320 |
+| Optometristas | 41,390 | $143,000 |
+| Profesores de Derecho, Nivel Universitario | 14,570 | $142,440 |
+| Trabajadores de Transporte Aéreo | 313,070 | $140,030 |
+
+## 7.2 Canáda
+
+Para los compradores Canadienses , Barbados , Estados Unidos , Costa Rica y México son los destinos favoritos para la busqueda de residencias en el continente Américano. Aunque estos cuatros países ocupan el interés principal de los canadienses para adquirir una vivienda, su orden ha cambiado y la cantidad de búsquedas ha bajado en todos ellos. Tan solo , en particular, la caída del 40% en las búsquedas de propiedades en Estados Unidos fue tan notable que desplazó al país vecino de Canadá al tercer lugar, haciendo que Costa Rica ocupe el segundo puesto.
+
+![output (18).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/069bb0b3-c367-45ef-8dca-3adebfe0f738/output_(18).png)
+
+**Principales lugares de interés en México**
+
+- 1️⃣Puerto Vallarta, Jalisco
+- 2️⃣Bahía de Banderas, Nayarit
+- 3️⃣Tulum, Quintana Roo
+- 4️⃣Playa del Carmen, Yucatán
+- 5️⃣Santa María Huatulco, Oaxaca
+- 6️⃣Mérida, Yucatán
+
+## **7.2.1 Identificación de Características Demográficas Clave**
+
+Los canadienses interesados en adquirir viviendas en México parecen ser bastante flexibles con respecto al tipo de propiedad que buscan. Aproximadamente el 48% de las búsquedas son para casas y el 45% para condominios, lo que indica una distribución casi equitativa en sus preferencias.
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/28676b21-4628-4464-9b81-eb60133b22ab/image.png)
+
+Las características del cliente potencial canadiense que explora propiedades en México posee una edad principalmente entre los 45 a los 54 años de edad. Aproximadamente el 57% de ellos son hombres .
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/0c3509be-1302-4286-86c3-91f1c5c8d3aa/image.png)
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/07aa800e-8dbe-422d-8566-d560aa4c030d/image.png)
+
+Lo curioso es que tanto los  jóvenes (de 25 a 34 años) como los  adultos (de 35 a 44 años) generan más tráfico a las páginas inmobiliarias de México que los jubilados. Las personas de 65 años o más, a pesar de su posible interés en adquirir una vivienda en climas cálidos para su retiro, son superadas en cantidad por individuos más jóvenes.
+
+## 7.2.2 Cliente Potencial Canadiense
+
+![h72nK--nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-cliente-potencial-canadiense-por-provincia (2).png](attachment:111b5eef-780d-4276-ac9c-4c5b6449b72b:d89b0385-c20b-46a8-b643-8f75f49933b4.png)
+
+Las ciudades de Canadá presentan un patrón notable en la distribución de compradores foráneos:
+
+- **En el este**, la provincia de **Quebec y Ontario** se posiciona como una de las principales fuentes de compradores, impulsada probablemente por la alta densidad poblacional y el desarrollo económico de ciudades como Toronto.
+- **En el oeste**, **British Columbia** y **Alberta** se destacan como actores clave, posiblemente debido a su proximidad geográfica y a una mayor conexión cultural con América Latina.
+- **Otras provincias**, como **Manitoba** y **Saskatchewan**, también aportan compradores pero en menor medida, lo que refleja un interés diversificado a nivel nacional en las oportunidades inmobiliarias de Puerto Vallarta.
+
+| **N°** | **Provincia** | Pp | Población | Index |
+| --- | --- | --- | --- | --- |
+| 1 | Québec | 15% | 8,501,833 | 3.36 |
+| 2 | Ontario | 8% | 14,223,942 | 2.99 |
+| 3 | British Columbia | 13% | 5,147,712 | 1.76 |
+| 4 | Alberta | 11% | 4,421,876 | 1.28 |
+| 5 | Manitoba | 23% | 1,379,584 | 0.83 |
+| 6 | Saskatchewan | 17% | 1,174,909 | 0.53 |
+| 7 | Nova Scotia | 6% | 969,383 | 0.15 |
+| 8 | New Brunswick | 7% | 775,610 | 0.14 |
+
+## 7.2.3 Estadísticas de Empleo y Ocupaciones Salariales
+
+En el caso de los trabajadores canadienses, las profesiones con ingresos anuales elevados, como altos ejecutivos, médicos especializados y expertos en tecnología, conforman un grupo destacado dentro del mercado. Estas ocupaciones suelen caracterizarse por su solidez económica y una inclinación hacia propiedades de lujo. Para una mejor comprensión de este segmento, se presenta una tabla que detalla y clasifica a los clientes potenciales provenientes de Canadá
+
+| Ocupación | Salario Promedio Anual  |
+| --- | --- |
+| Psiquiatra | $308,023.00 |
+| Doctor/Médico | $299,811.00 |
+| Cardiólogo | $299,500.00 |
+| Anestesiólogo | $297,411.00 |
+| Cirujano | $267,083.00 |
+| Dentista | $200,000.00 |
+| Optometrista | $154,905.00 |
+| Gerente | $145,972.00 |
+| Abogado | $145,136.00 |
+| Director | $142,473.00 |
+| Ingeniero Eléctrico | $135,778.00 |
+| Científico de Datos | $135,260.00 |
+| Ingeniero de Software | $132,604.00 |
+| Banquero de Inversiones | $129,072.00 |
+| Controlador de Tráfico Aéreo | $127,294.00 |
+| Desarrollador Back-End | $126,750.00 |
+| Ingeniero de Proyectos | $122,988.00 |
+| Ingeniero de Sistemas | $122,852.00 |
+| Desarrollador Full-Stack | $122,694.00 |
+| Ingeniero de Diseño | $122,468.00 |
+| Analista de Calidad (QA) | $122,428.00 |
+| Ingeniero Mecánico | $122,075.00 |
+| Arquitecto | $121,865.00 |
+| Ingeniero en Minas | $115,510.00 |
+| Actuario | $115,229.00 |
+| Geólogo | $115,000.00 |
+| Ingeniero Químico | $115,000.00 |
+| Físico | $114,137.00 |
+| Ingeniero Civil | $111,735.00 |
+| Gerente de Contabilidad | $109,947.00 |
+| Ingeniero Aeroespacial | $109,070.00 |
+| Ingeniero Ambientales | $105,000.00 |
+| Director de Universidad | $104,325.00 |
+| Desarrollador de Front-End  | $103,404.00 |
+| Consultor de Seguridad | $102,855.00 |
+| Psicólogo | $102,416.00 |
+| Economista | $100,984.00 |
+| Analista Financiero | $100,441.00 |
+
+## **Identificación de Características Demográficas Claves en el Mercado Nacional**
+
+## 7.3 México
+
+Para los clientes potenciales del país, la búsqueda de residencias en la zona metropolitana de Puerto Vallarta. 
+
+![EYqkk--nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-inter-s-de-compradores-nacionales-en-la-zmpv (2).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/1fc7c1fb-dfbe-491b-856c-23a65e908fcd/3e59fa70-1e5a-4da1-b967-8f52e26fc196.png)
+
+## **7.3.1 Identificación de Características Demográficas Clave**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/e481bfae-62b0-45e8-9811-fc560e0969c3/image.png)
+
+Las características del cliente potencial mexicano que explora propiedades en la zona metropolitana de Puerto Vallarta  posee una edad principalmente entre los 45 a los 54 años de edad. Aproximadamente el 60.1% de ellos son hombres.
+
+## 7.3.2 Cliente Potencial Mexicano
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/fe1d8724-ba52-4af1-aa36-77646ce8e59d/image.png)
+
+## 7.3.3 Estadísticas de Empleo y Ocupaciones Salariales
+
+En el caso de los trabajadores mexicanos, las profesiones con ingresos anuales elevados, como altos ejecutivos, expertos en tecnología especializados y personal del área de la salud, conforman un grupo destacado dentro del mercado. Estas ocupaciones suelen caracterizarse por su solidez económica y una inclinación hacia propiedades de lujo. Para una mejor comprensión de este segmento, se presenta una tabla que detalla y clasifica a los clientes potenciales provenientes de México.
+
+| **Ocupación** | **Salario Promedio Anual (MXN)** |
+| --- | --- |
+| Director Ejecutivo | $375,000.00 |
+| Gerente de Contabilidad | $342,000.00 |
+| Desarrollador full-stack | $330,000.00 |
+| Patólogo | $300,000.00 |
+| Desarrollador de front-end | $294,000.00 |
+| Ingeniero Aeroespacial | $288,000.00 |
+| Desarrollador de back-end | $276,000.00 |
+| Data Analista | $274,786.00 |
+| Gerente de Proyecto | $267,000.00 |
+| Consultor de Seguridad | $264,000.00 |
+| Gerente de Marketing | $264,000.00 |
+| Gerente General de Hotel | $240,000.00 |
+| Gerente de Almacén | $240,000.00 |
+| Gerente de productos | $225,348.00 |
+| Cardiólogo | $222,000.00 |
+| Superintendente | $216,000.00 |
+| Gerente de Cuentas | $216,000.00 |
+| Doctor/Médico | $204,000.00 |
+| Ingeniero de software | $192,000.00 |
+| Agente de Bienes Raíces | $183,000.00 |
+| Especialista de cuentas por pagar | $180,000.00 |
+| Coordinador de Marketing | $180,000.00 |
+| Inspector de Obras | $177,180.00 |
+| Analista de Negocios | $168,000.00 |
+| Agente de Seguros | $168,000.00 |
+| Director de escuela | $168,000.00 |
+| Escolta | $168,000.00 |
+| Analista financiero | $156,000.00 |
+| Ingeniero de diseño | $156,000.00 |
+| Especialista de cuentas por cobrar | $150,000.00 |
+| Ingeniero de proyectos | $150,000.00 |
+| Asesor de Inversión | $149,502.00 |
+
+# 8 Análisis de la Competencia
+
+## Introducción
+
+Es esencial comprender el panorama de la competencia para identificar oportunidades y desafíos. Este análisis de la competencia se enfoca en evaluar las características e inventarios de los departamentos competidores, con el objetivo de establecer una comparación precisa y relevante con las torres de Le Curve.
+
+https://www.google.com/maps/d/edit?mid=1Q_izhjCtAo-UcBgtLoGP4nmAsWwgRrE&usp=sharing
+
+## 8.1 Karuma Costa Living
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/29913919-d12e-433d-9b32-0d5023119799/image.png)
+
+El desarrollo Karuma Costa Living tiene una cercanía considerable a Le Curve, se ubica en Blvd Riviera Nayarit 1212, Centro, 63735 Las Jarretaderas, Nayarit., cerca de Nuevo Vallarta, a aproximadamente 1.1 km. 
+
+Este cuenta con características similares, por lo que se identifica como una competencia totalmente directa, esto resulta de interés para conocer el ritmo al que ha crecido el condominio.
+
+## Departamentos en el Condominio
+
+🎯 432 unidades en 9 torres
+
+🏪 30 locales comerciales 
+
+⌛ Fecha de Entrega:
+
+- 🚧Inicio de Obra: Julio 2026
+- 🏢Torre 1: Diciembre 2026 - Mayo 2027
+
+### Amenidades
+
+- Alberca-Playa privada artificial
+- Lagunas cristalinas para actividades acuáticas
+- Albercas climatizadas
+- Gimnasio
+- Áreas de yoga y meditación
+- Cancha de pádel
+- Cancha de pickleball
+- Parque acuático
+- Áreas de picnic y asadores
+- Área pet-friendly: Pet park
+- Fire pits
+- Minimarket
+- Bar
+- Voleibol de playa
+- Área de hamacas/oasis
+- Lobby
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/894b47eb-88e5-43c3-9c31-a9fc2786b118/4c7c9d83-5ca0-4a20-846d-a675bcca5f57.png)
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/855a1190-96c3-4232-8dc0-295a5af919e6/a876f011-f7c3-443e-94e1-0d5c276da523.png)
+
+## ****Distribución de Modelos
+
+**Modelo Terra**
+
+![470215312_122113281902605874_1378442809345926252_n.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/57204452-2bc3-4fa9-a725-380a76761529/470215312_122113281902605874_1378442809345926252_n.jpg)
+
+- **Superficie Interior:** 79.33 m²
+- **Terraza:** 10.53 m²
+- **Total:** 89.86 m²
+- **Distribución:** 2 recámaras, 2 baños, sala, cocina y área de lavado.
+- **Vista:** Montañas.
+- **Precio Desde:** $4,185,838 MXN.
+
+**Modelo Costa**
+
+![470199102_122113281854605874_532079726207470078_n.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/e71642f5-19b5-41e3-a10b-ec5921327e3a/470199102_122113281854605874_532079726207470078_n.jpg)
+
+- **Superficie Interior:** 93.24 m²
+- **Terraza:** 17.05 m²
+- **Total:** 110.29 m²
+- **Distribución:** 2 recámaras más un espacio flexible (flex), 2 baños, sala, cocina y área de lavado.
+- **Vista:** Mar.
+- **Precio Desde:** $5,403,456 MXN.
+
+### Precios del Inventario
+
+| Torre | Piso | Tipo de Departamento | Superficie (m²) | Recámaras | Precio (MXN) | Precio (USD) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1 | Terra B PLUS | 104.12 | 2 | $4,397,297.65 | $217,906.99 |
+| 1 | 1 | Terra C PLUS | 139.12 | 2 | $5,073,334.35 | $251,407.82 |
+| 1 | 2 | Terra A  | 89.89 | 2 | $4,185,838.9  | $207,428.20 |
+| 1 | 2 | Terra B  | 90.20 | 2 | $4,193,468 | $207,806.26 |
+| 1 | 3 | Terra A  | 89.89 | 2 | $4,215,838.9  | $208,914.85 |
+| 1 | 3 | Terra B  | 90.20 | 2 | $4,193,468 | $207,806.26 |
+| 1 | 4 | Terra A  | 89.89 | 2 | $4,215,838.9  | $208,914.85 |
+| 1 | 4 | Terra B  | 90.20 | 2 | $4,193,468 | $207,806.26 |
+| 1 | 5 | Terra A | 89.89 | 2 | $4,215,838.9  | $208,914.85 |
+| 1 | 5 | Terra B  | 90.20 | 2 | $4,193,468 | $207,806.26 |
+| 1 | 6 | Terra A | 89.89 | 2 | $4,215,838.9  | $208,914.85 |
+| 1 | 6 | Terra B  | 90.20 | 2 | $4,193,468 | $207,806.26 |
+
+***Tipo de cambio interbancario al 13/03/2025*
+
+---
+
+## 8.2 Alana Wellness Living
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/e18c33a2-d6f7-4e73-9f54-2ae49cb85092/image.png)
+
+Alana Wellness Living  es una residencia con vista y acceso muy cercano a Le Curve, este se ubica en Puerto Vallarta - Tepic 430-Int F-S1, Valle Dorado, 63735 Mezcales, Nayarit ., a una distancia aproximada de 3.00 km . Debido a las características tanto de interiores como exteriores,  se considera un competidor muy cercano. Así como el anterior complejo habitacional, resulta de interés hacer un análisis profundo.
+
+## Departamentos en el Condominio
+
+🎯 300 unidades en 7 torres en 6 Niveles
+
+🏪 Un edificio comercial que te recibe al frente con 32 cajones de estacionamiento.
+
+⌛ Fecha de Entrega:
+
+- 🚧Inicio de Obra: Octubre 2024
+- 🏢Entrega: En 4 fases . Primera en Noviembre 2025
+
+### Amenidades
+
+- Moderno lobby
+- Espacios de coworking
+- Cancha de pádel
+- Gimnasio
+- Área de hamacas
+- Reading club
+- Área pet-friendly: Dog park
+- Kids park
+- Tres albercas
+- Áreas de yoga y meditación
+- Parque acuático
+- Áreas de picnic y asadores
+
+- Fire pits (pozo de fuego)
+- Mini market
+- Palapas con bar
+- Voleibol de playa
+- Área de hamacas/oasis
+- Playa familiar y de actividades
+- Área comercial
+- Alberca playa
+- Asadores
+- Alberca climatizada
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/8fcb1b9d-2edc-4076-91d5-d5d4df4cb636/699c3919-2545-46bb-b1b9-4f81b1707c3a.png)
+
+## **Distribución de Modelos**
+
+**Modelo: Depa C1 B**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/7b670643-2ec4-4dc0-a798-05fb874bb11e/image.png)
+
+- Superficie: **82.69 m²**
+    - **2 recámaras**
+    - **2 baños**
+    - **Sala**
+    - **Cocina integral con desayunador**
+    - **Lavandería**
+    - **Terraza**
+    - **1 estacionamiento**
+
+**Modelo: Depa C1 B-PB**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/ac88078b-3f4b-44ec-b2f7-d33e81bb4936/image.png)
+
+Superficie: 103.25 m²
+
+2 recámaras
+
+2 baños
+
+Sala
+
+Cocina integral con desayunador
+
+Lavandería
+
+Terraza
+
+1 estacionamiento
+
+**Modelo: Depa D1 - PB**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/f7041c12-fcb1-4e8f-9fa3-a14c7ca498ba/image.png)
+
+- **Superficie**: 142.13 m²
+- **Características**:
+    
+    3 recámaras
+    
+    2 baños
+    
+    Sala - comedor
+    
+    Cocina integral
+    
+    Lavandería
+    
+    Terraza
+    
+    1 estacionamiento
+    
+
+**Modelo: Depa C1 PB**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/c42b31c4-2650-4f98-b815-f7c4e8697e41/image.png)
+
+Superficie: 105.87 m²
+
+2 recámaras
+
+2 baños
+
+- Sala
+- Cocina integral con desayunador
+- Lavandería
+- Terraza
+- 1 estacionamiento
+
+**Modelo: Depa D1**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/e5facd38-73f2-4b1c-8318-217e59ce7b3f/image.png)
+
+Superficie: 114.24 m²
+
+3 recámaras
+
+2 baños
+
+Sala - comedor
+
+Cocina integral
+
+Lavandería
+
+Terraza
+
+1 estacionamiento
+
+| Torre  | Piso | Tipo de Departamento | Superficie (m²) | Recámaras | Baños | Precio (MXN) | Precio (USD)** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Alana A | 1 | 201  | 84.91 | 2 | 2 | $4,245,500.00 | $210,384.69 |
+| Alana A | 1 | 202  | 114.46 | 3 | 2 | $5,606,580.00 | $277,832.67 |
+| Alana A | 1 | 206 | 114.46 | 3 | 2 | $4,141,500.00 | $205,231.00 |
+| Alana A | 2 | 302 | 114.46 | 3 | 2 | $5,721,000.00 | $283,502.73 |
+| Alana A | 2 | 305 | 114.46 | 3 | 2 | $5,721,000.00 | $283,502.73 |
+| Alana A | 2 | 306  | 82.83 | 2 | 2 | $4,224,330.00 | $209,335.62 |
+| Alana A | 3 | 401  | 84.91 | 2 | 2 | $4,415,320.00 | $218,800.08 |
+| Alana A | 3 | 402  | 114.46 | 3 | 2 | $5,835,420.00 | $289,172.78 |
+| Alana A | 4 | 501 | 84.91 | 2 | 2 | $4,500,230.00 | $223,007.78 |
+| Alana A | 4 | 502  | 114.46 | 3 | 2 | $5,949,840.00 | $294,842.84 |
+| Alana A | 4 | 505  | 114.46 | 3 | 2 | $5,949,840.00 | $294,842.84 |
+| Alana B | 1 | 201  | 84.91 | 2 | 2 | $4,245,500.00 | $210,384.69 |
+| Alana B | 1 | 202  | 114.46 | 3 | 2 | $5,606,580.00 | $277,832.67 |
+| Alana B | 1 | 205 | 114.46 | 3 | 2 | $5,606,580.00 | $277,832.67 |
+| Alana B | 2 | 301  | 84.91 | 2 | 2 | $4,330,410.00 | $214,592.39 |
+| Alana B | 2 | 302  | 114.46 | 3 | 2 | $5,721,000.00 | $283,502.73 |
+| Alana B | 2 | 305  | 114.46 | 3 | 2 | $5,721,000.00 | $283,502.73 |
+| Alana B | 3 | 402 | 114.46 | 3 | 2 | $5,835,420.00 | $289,172.78 |
+| Alana B | 3 | 405 | 114.46 | 3 | 2 | $5,835,420.00 | $289,172.78 |
+
+***Tipo de cambio interbancario al 13/03/2025*
+
+---
+
+## 8.3 D’Toscana - Nuevo Vallarta
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/49389061-5e8b-4df0-bc6d-817e320e23cb/image.png)
+
+D´Toscana es un complejo de departamentos ubicado en Av México 61, 63735 Nuevo Vallarta, Nayarit . a una distancia de aproximada de 3 km, de Le Curve
+
+## Departamentos en el Condominio
+
+🎯 142 unidades en 2 torres en 6 Niveles
+
+🏪 Un edificio comercial que te recibe al frente con 32 cajones de estacionamiento.
+
+⌛ Fecha de Entrega:
+
+- 🚧Inicio de Obra: Octubre 20219
+- 🏢Entrega:  Primera fase en Noviembre  2022
+
+### Amenidades
+
+En el Roof Top de cada torre:
+
+- Alberca infinity Climatizada
+- Área de Asadores
+- Sky bar
+- Gimnasio
+- Terraza techada
+- Asoleadores
+- Gimnasio
+- Kids Club
+- Seguridad 24/7
+- Estacionamientos
+- Salón de Eventos
+- Áreas Verdes
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/9622f398-d3fd-4ab5-b2d2-6c96737fd762/image.png)
+
+## **Distribución de Modelos**
+
+**Casa Jardín 2 Recámaras** 
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/c4df94c8-e7bc-4234-a855-0d93abf2364b/image.png)
+
+- Tamaño: 130 m²
+- 2 Recámaras
+- 2 Baños
+- Cuarto de lavado.
+- Cocina, comedor y sala.
+- Amplia terraza y jardín.
+
+**Casa Jardín 3 Recámaras** 
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/acaae2df-e022-4da1-abb0-e22a3eaa97ab/image.png)
+
+- Tamaño: 143 m²
+- 3 Recámaras
+- 2.5 Recámara secundaria.
+- Cuarto de lavado.
+- Cocina, comedor y sala.
+- Amplia terraza y jardín
+
+Niveles 2-5 : 2 Recámaras
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/e0370389-fea7-4587-ba53-23be9683e9ce/image.png)
+
+- Tamaño: 103 m²
+- 2 Recámara
+- 2 Baños
+- Cuarto de lavado.
+- Cocina, comedor y sala.
+- Amplia terraza apta para comedor y asador.
+
+Niveles 2-5 : 3 Recámaras
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/3934c0af-3527-4b38-8854-05133cc4e539/image.png)
+
+- Tamaño: 136 m²
+- 3 Recámaras
+- 2.5 Baños
+- Cuarto de lavado.
+- Medio baño.
+- Cocina, comedor y sala.
+- Amplia terraza apta para comedor y parrilla.
+
+***Penthouse : 3 Recámaras / 2.5 Baños***
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/9b5079bb-f475-4091-83dd-970792170103/image.png)
+
+- *Tamaño: 137 m²*
+- *3 Recámaras*
+- *2.5 Baños*
+- *Cuarto de lavado.*
+- *Cocina, comedor y sala.*
+- *Amplia terraza apta para comedor y parrilla.*
+
+**Penthouse : 2 Recámaras / 2.5 Baños**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/7800b56c-c7ca-4a8d-b8eb-f96325ff135f/image.png)
+
+- Tamaño: 122 m²
+- 3 Recámaras
+- 2.5 Baños
+- Cuarto de lavado.
+- Cocina, comedor y sala.
+- Amplia terraza apta para comedor y parrilla.
+
+***Penthouse : 2 Recámaras / 2 Baños***
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/30b5fe89-f189-4cd3-8045-ce282807db70/image.png)
+
+- *Tamaño: 116 m²*
+- *3 Recámaras*
+- *2 Baños*
+- *Cuarto de lavado.*
+- *Cocina, comedor y sala.*
+- *Amplia terraza apta para comedor y parrilla.*
+
+### Precios del Inventario
+
+| Torre | Piso | Tipo de Departamento | Superficie (m²) | Recámaras | Baños | Precio (MXN) | Precio (USD)** |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Lucca | 1 | 103 | 162.37 | 2 | 3 | $7,755,000.00 | $384,297.09 |
+| Lucca | 1 | 104 | 168.56 | 2 | 3 | $7,755,000.00 | $384,297.09 |
+| Lucca | 1 | 111 | 169.65 | 2 | 2.5 | $7,800,000.00 | $386,527.05 |
+| Lucca | 1 | 102 | 169.91 | 2 | 3 | $7,890,000.00 | $390,986.98 |
+| Lucca | 1 | 105 | 173.64 | 2 | 3 | $7,945,000.00 | $393,712.49 |
+| Lucca | 1 | 112 | 189.45 | 3 | 3 | $9,210,000.00 | $456,399.25 |
+| Lucca | 1 | 108 | 192.9 | 3 | 3.5 | $9,400,000.00 | $465,814.66 |
+| Lucca | 1 | 101 | 199.43 | 3 | 3 | $9,295,000.00 | $460,611.41 |
+| Lucca | 1 | 107 | 207.47 | 3 | 3 | $9,680,000.00 | $479,689.99 |
+| Lucca | 1 | 106 | 216.33 | 3 | 3 | $9,730,000.00 | $482,167.72 |
+| Lucca | 2 | 203 | 121.54 | 2 | 2.5 | $6,570,000.00 | $325,574.71 |
+| Lucca | 2 | 209 | 121.54 | 2 | 2.5 | $6,460,000.00 | $320,123.69 |
+| Lucca | 2 | 210 | 121.54 | 2 | 2.5 | $6,460,000.00 | $320,123.69 |
+| Lucca | 2 | 202 | 123.73 | 2 | 2.5 | $6,625,000.00 | $328,300.22 |
+| Lucca | 2 | 208 | 123.73 | 2 | 2.5 | $6,515,000.00 | $322,849.20 |
+| Lucca | 2 | 201 | 165.16 | 3 | 3 | $8,620,000.00 | $427,161.95 |
+| Lucca | 2 | 212 | 167.21 | 3 | 3 | $8,560,000.00 | $424,188.66 |
+| Lucca | 2 | 206 | 169.91 | 3 | 3 | $8,780,000.00 | $435,090.71 |
+| Lucca | 2 | 207 | 169.91 | 3 | 3 | $8,670,000.00 | $429,639.69 |
+| Lucca | 3 | 309 | 118.24 | 2 | 2.5 | $6,430,000.00 | $318,637.05 |
+| Lucca | 3 | 302 | 120.41 | 2 | 2.5 | $6,555,000.00 | $324,831.39 |
+| Lucca | 3 | 308 | 120.41 | 2 | 2.5 | $6,445,000.00 | $319,380.37 |
+| Lucca | 3 | 306 | 167.45 | 3 | 3 | $8,980,000.00 | $445,001.66 |
+| Lucca | 3 | 307 | 168.92 | 3 | 3 | $8,875,000.00 | $439,798.41 |
+| Lucca | 3 | 312 | 172.4 | 3 | 3 | $8,765,000.00 | $434,347.39 |
+| Lucca | 4 | 403 | 118.24 | 2 | 2.5 | $6,695,000.00 | $331,769.06 |
+| Lucca | 4 | 402 | 120.41 | 2 | 2.5 | $6,835,000.00 | $338,706.72 |
+| Lucca | 4 | 411 | 120.41 | 2 | 2.5 | $6,720,000.00 | $333,007.92 |
+| Lucca | 4 | 401 | 166.98 | 3 | 3 | $9,145,000.00 | $453,178.19 |
+| Lucca | 4 | 406 | 167.44 | 3 | 3 | $9,250,000.00 | $458,381.44 |
+| Lucca | 4 | 412 | 167.5 | 3 | 3 | $9,035,000.00 | $447,727.17 |
+| Lucca | 4 | 407 | 169.78 | 3 | 3 | $9,140,000.00 | $452,930.42 |
+| Lucca | 5 | 504 | 119.49 | 2 | 2.5 | $6,935,000.00 | $343,662.20 |
+| Lucca | 5 | 509 | 119.49 | 2 | 2.5 | $6,825,000.00 | $338,211.17 |
+| Lucca | 5 | 503 | 120.36 | 2 | 2.5 | $6,935,000.00 | $343,662.20 |
+| Lucca | 5 | 510 | 120.36 | 2 | 2.5 | $6,825,000.00 | $338,211.17 |
+| Lucca | 5 | 502 | 121.66 | 2 | 2.5 | $7,040,000.00 | $348,865.44 |
+| Lucca | 5 | 505 | 121.66 | 2 | 2.5 | $7,035,000.00 | $348,617.67 |
+| Lucca | 5 | 508 | 121.66 | 2 | 2.5 | $6,935,000.00 | $343,662.20 |
+| Lucca | 5 | 512 | 167.22 | 3 | 3 | $9,305,000.00 | $461,106.95 |
+| Lucca | 5 | 501 | 167.63 | 3 | 3 | $9,415,000.00 | $466,557.98 |
+| Lucca | 5 | 507 | 169.49 | 3 | 3 | $9,415,000.00 | $466,557.98 |
+| Lucca | 5 | 506 | 169.91 | 3 | 3 | $9,520,000.00 | $471,761.23 |
+| Siena | 6 | PH 8 | 149 | 2 | 2 | $6,970,000.00 | $345,396.61 |
+| Siena | 6 | PH 11 | 151 | 2 | 2.5 | $6,970,000.00 | $345,396.61 |
+| Siena | 6 | PH 10 | 154 | 2 | 2.5 | $7,285,000.00 | $361,006.36 |
+| Siena | 6 | PH 9 | 156 | 2 | 2.5 | $7,285,000.00 | $361,006.36 |
+
+***Tipo de cambio interbancario al 13/03/2025*
+
+---
+
+## 8.4 Vitania Residencial - Nuevo Vallarta
+
+![Vitania.webp](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/0cde1608-22b3-4878-a840-17bbec89d418/Vitania.webp)
+
+**Vitania Residencial es una torre de departamentos vertical ubicado en carretera Federal 200 Tepic-Puerto Vallarta Núm. 155 Jarretaderas, 63735 Nuevo Vallarta, Nayarit a tan solo 400mts. de Le Curve.**
+
+## Departamentos en el Condominio
+
+🎯 78 unidades en 1 torre en 6 Niveles con 13 condominios por nivel.
+
+🏪 Un edificio comercial de 18 locales comerciales repartido en 3 niveles 
+
+🏨 Hotel operado por Hampton by Hilton, con 108 habitaciones equipadas
+
+⌛ Fecha de Entrega:
+
+- 🚧Inicio de Obra: Febrero 2022
+- 🏢Entrega:  85% de avance en Agosto 2024
+
+### **Amenidades**
+
+Roof Top de 800 m² para usos múltiples:
+
+- Alberca con asador y asoleadero
+- Gimnasio
+- Estacionamiento subterráneo
+- Seguridad las 24 horas
+- Centro comercial
+- Hotel Hampton by Hilton
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/9246c784-5983-40ec-9e2e-23ab3c475e0d/image.png)
+
+## **Distribución de Modelos**
+
+**Tipo 1**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/a4071077-0d93-4d6c-b1e9-39662aa28f07/image.png)
+
+2 Recámaras.
+
+1 Flex.
+
+3 Baños.
+
+INTERIOR: 124.59 m2.
+
+TERRAZA: 8.00 m2.
+
+TOTAL: 132.59 m2.
+
+**Tipo 2**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/63c8320d-1fd3-48ab-8e80-4df1b00caaee/image.png)
+
+2 Recámaras.
+
+3 Baños.
+
+INTERIOR: 98.43 m2.
+
+TERRAZA: 5.44 m2.
+
+TOTAL: 103.87 m2.
+
+**Tipo 3**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/bf7654f0-f8f0-4b67-9efc-a0f6d593a5ba/image.png)
+
+1 Recámara + Flex.
+
+2 Baños.
+
+INTERIOR: 80.86 m2.
+
+TERRAZA: 12.16 m2.
+
+TOTAL: 93.02 m2.
+
+**Tipo 4**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/366e021c-c04b-4bbf-bba6-56de16a0731a/image.png)
+
+1 Recámara + Flex.
+
+2 Baños.
+
+INTERIOR: 82.42 m2.
+
+TERRAZA: 21.45 m2.
+
+TOTAL: 103.87 m2.
+
+**Tipo 5**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/b36cf3e7-a47a-4b4f-9f44-ab5970a4b325/image.png)
+
+1 Recámara.
+
+2 Baños.
+
+INTERIOR: 71.29 m2.
+
+TERRAZA: 9.77 m2.
+
+TOTAL: 81.06 m2.
+
+**Tipo 6**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/c3fcf944-2bd4-4f5f-bf6d-408178b91bc2/image.png)
+
+1 Recámara.
+
+Sala opción flex.
+
+2 Baños.
+
+INTERIOR: 76.64 m2.
+
+TERRAZA: 5.69 m2.
+
+TOTAL: 82.33 m2.
+
+### Precios del Inventario
+
+---
+
+| Tipo de Departamento | Total (SqFt) | Recámaras | Baños | Precio (USD) |
+| --- | --- | --- | --- | --- |
+| 102 | 1,361.57 | 2 | 3 | $301,746 |
+| 104 | 1,372.43 | 1 | 2 | $294,227 |
+| 110 | 1,402.99 | 1 | 2 | $309,127 |
+| 111 | 1,388.25 | 1 | 2 | $300,526 |
+| 203 | 1,135.39 | 1 | 2 | $246,255 |
+| 204 | 1,124.63 | 1 | 2 | $246,255 |
+| 205 | 1,296.90 | 2 | 3 | $287,972 |
+| 210 | 1,124.63 | 1 | 2 | $246,255 |
+| 211 | 1,133.88 | 1 | 2 | $248,484 |
+| 305 | 1,296.90 | 2 | 3 | $293,072 |
+| 307 | 1,252.24 | 1 | 2 | $276,451 |
+| 308 | 1,241.48 | 1 | 2 | $276,451 |
+| 313 | 1,009.71 | 1 | 2 | $242,921 |
+| 404 | 1,241.48 | 1 | 2 | $285,801 |
+| 408 | 1,124.63 | 1 | 2 | $259,854 |
+| 410 | 1,241.48 | 1 | 2 | $285,801 |
+| 411 | 1,250.63 | 1 | 2 | $287,987 |
+| 412 | 1,006.81 | 1 | 2 | $236,919 |
+| 502 | 1,252.14 | 2 | 3 | $290,025 |
+| 506 | 1,286.14 | 2 | 3 | $300,722 |
+| 507 | 1,241.48 | 2 | 3 | $290,051 |
+| 512 | 996.05 | 1 | 2 | $247,818 |
+| 602 | 1,252.24 | 2 | 3 | $295,350 |
+| 604 | 1,241.48 | 2 | 3 | $294,301 |
+| 607 | 1,241.48 | 2 | 3 | $295,350 |
+| 608 | 1,241.48 | 2 | 3 | $295,350 |
+| 609 | 1,241.48 | 2 | 3 | $295,350 |
+
+## 8.5 Iyari  - Nuevo Vallarta
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/14d2c6a7-24e4-44a4-9724-484433311c18/image.png)
+
+**Iyari es un espacio Residencial de departamentos vertical ubicado en Avenida México 210, 63735 Las Jarretaderas, Nayarit a tan solo 2 km de Le Curve.**
+
+## Departamentos en el condominio
+
+🎯 120 unidades en 4 torre en 6 Niveles 
+
+⌛ Fecha de Entrega:
+
+- 🚧Inicio de Obra: 2020
+- 🏢Entrega:  Inicios de 2022
+
+### Amenidades
+
+Alberca semiolímpica con jacuzzi climatizado.
+
+Gimnasio completamente equipado.
+
+Lounge bar y área de BBQ.
+
+Salón de usos múltiples.
+
+Kids zone.
+
+Relax zone.
+
+Estacionamiento subterráneo.
+
+Seguridad las 24 horas.
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/39ee8561-4a82-40ec-961f-5513efcdd1a2/image.png)
+
+## **Distribución de modelos**
+
+**Zevi**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/b0896505-5164-4223-ae27-676afdfbce80/image.png)
+
+24 Unidades
+
+Área: 132.35m2
+
+3 Recámaras
+
+2 Baños
+
+Cocina
+Sala
+Comedor
+Terraza
+Cuarto De Lavado
+Jardinera con riego por goteo
+Estacionamiento incluido
+
+**Huta**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/ca5fbbe0-464b-4c06-8b24-273fc137b827/image.png)
+
+36 Unidades
+
+Área: 109.90m2
+
+2 Recámaras
+
+1 Flex
+
+2 baños
+
+Cocina
+Sala
+Comedor
+Terraza
+Cuarto De Lavado
+Jardinera con riego por goteo
+Estacionamiento incluido
+
+**Jaica**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/3bf3b7d3-3d9d-4b3f-89f0-531555ddbd17/image.png)
+
+60 Unidades 
+
+Área: 94.20m2
+
+2 Recámaras
+
+2 baños
+Cocina
+Sala
+Comedor
+Terraza
+Cuarto De Lavado Jardinera con riego por goteo
+Estacionamiento incluido
+
+### Precio de Inventario
+
+| Piso | Tipo de Departamento | Superficie (m²) | Recámaras | Baños | Precio (MXN) | Precio (USD) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 |  | 94 | 2 | 2 | $5,000,000.00 | $247,773.75 |
+|  |  | 94 | 2 | 2 | $4,700,000.00 | $232,907.33 |
+|  |  | 94 | 2 | 2 | $4,800,000.00 | $237,862.80 |
+| 4 |  | 95 | 2 | 2 | $4,700,000.00 | $232,907.33 |
+| 4 |  | 107 | 2 | 2 | $4,700,000.00 | $232,907.33 |
+|  |  | 109 | 2 | 2 | $5,300,000.00 | $262,640.18 |
+|  |  | 109 | 2 | 2 | $5,300,000.00 | $262,640.18 |
+| 6 |  | 110 | 3 | 2 | $6,300,000.00 | $312,194.93 |
+| 4 |  | 110 | 3 | 2 | $5,600,000.00 | $277,506.60 |
+|  |  | 132 | 3 | 2 | $5,950,000.00 | $294,850.77 |
+| 3 |  | 134 | 2 | 2 | $5,300,000.00 | $262,640.18 |
+| 5 |  | 135 | 3 | 2 | $6,050,000.00 | $299,806.24 |
+|  |  | 135 | 3 | 2 | $6,500,000.00 | $322,105.88 |
+
+***Tipo de cambio interbancario al 13/03/2025*
+
+---
+
+## 8.6 Matriz comparativa de Amenidades
+
+El objetivo es presentar un marco para el análisis comparativo de las amenidades de Le Curve frente a las 5 potenciales competencias.
+
+Le Curve:
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/c62555ef-fcde-47d5-99cd-cac7c3feba4e/image.png)
+
+| Amenidad | Le Curve   | Karuma Costa Living | Alana Wellness Living | D’ Toscana | Ví­tania | Iyari |
+| --- | --- | --- | --- | --- | --- | --- |
+| Alberca infinita | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
+| Alberca con chapoteaderos | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Jacuzzi | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ |
+| Gimnasio | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Cancha de pádel | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Pet Zone | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Running Track | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Snack Bar | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ |
+| Área Grill | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ |
+| Kids Club | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ |
+| Cancha de Pickleball | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| Movie Room | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Spa | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Salón de usos múltiples (juegos , TV *, Eventos) | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Terrazas | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Área de palapas y asoleaderos | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Áreas verdes | 4,236 m² | Moderada | Moderadas | Limitadas | Limitada | Limitada |
+| Área de Yoga y Meditación* | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Fire Pits* | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Hotel | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ |
+| Área Comercial | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| Cancha de Voleybol* | ❌ | ✅ | ✅ | ❌ |  | ❌ |
+| Área de Hamacas* | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Área de Picnic y Asadores* | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Playa Artificial | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Lagunas  | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| Espacios CoWorking* | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Club de Lectura* | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| Parque Acuático* | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |
+
+La matriz de amenidades existentes muestra que Le Curve tiene una oferta muy buena y equilibrada en cuanto a amenidades esenciales y recreativas, pero existen oportunidades significativas para optimizar servicios clave y ampliar las opciones de lujo y tecnología con respecto a la Competencia , como lo es:
+
+Área de Yoga y Meditación
+
+Fire Pits
+
+Área de Picnic y Asadores
+
+Espacios CoWorking
+
+Parque Acuatico (Resbaladilla, Tobogan,Juegos,etc.)
+
+# 9 Optimización de Producto
+
+## Introducción
+
+Nuevo Vallarta es un destino de lujo situado en el estado de Nayarit, a orillas de la hermosa Bahía de Banderas. Este enclave turístico destaca por sus resorts de clase mundial, impresionantes playas de arena dorada y una vasta oferta de actividades acuáticas y recreativas. Su ambiente moderno y exclusivo atrae a visitantes de todo el mundo, convirtiéndolo en una elección ideal para vacacionar, vivir o invertir.
+
+A continuación, presentamos la investigación y análisis de optimización de producto, enfocados en la mejora de características tangibles que pueden modificarse y en aprovechar las oportunidades que el mercado ofrece.
+
+## 9.1 Tendencias de colores
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/49927ee2-f0b9-4f25-b48a-889c3d7cabd0/image.png)
+
+La tendencia en colores para condominios sigue siendo muy similar a la de los últimos años, destacándose el color blanco como el tono principal con sus distintas variaciones. 
+
+Con esta información, tenemos la oportunidad de decorar y adaptar diversas áreas comunes, exteriores e interiores según las tendencias predominantes. Un punto a favor , es que los colores claros, como el blanco o el beige, es perfecto para los condominios puesto que pueden contribuir a crear una sensación de mayor amplitud.
+
+## 9.1.1 Combinación con Gama de Colores en Tendencia
+
+El blanco, como lienzo base, ofrece una versatilidad inigualable al combinarse con una paleta de tonalidades variadas. Este color actúa como un catalizador, realzando y potenciando cada matiz que lo acompaña. Su neutralidad permite una fusión armónica que se adapta con elegancia a cualquier estilo, desde el minimalista hasta el más ecléctico, y en cualquier entorno, ya sea moderno, clásico o natural creando una alquimia que promete ser atesorada y admirada.
+A continuación presentamos una cápsula de colores vanguardista de 9 colores que presenta versatilidad que potencia la combinación con el blanco
+
+1. **Grounded  
+(SW 6089)**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/b8ea8da1-004b-4d6c-b650-c1dfc6d65842/image.png)
+
+**2. Sun Bleached  
+ (SW 9585)**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/dbd58a82-59c0-4442-9215-fc46bda93104/b9820572-0d3c-4c9e-afa0-e947e85c3901.png)
+
+1. **Chartreuse  
+(SW 007)**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/dab7a23a-5bd9-4c0a-b149-6b76603b44ba/image.png)
+
+1. **Rain Cloud 
+(SW 9639)**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/262518ea-bfe0-414d-88eb-ed5d1bc17e49/image.png)
+
+1. **Clove 
+(SW 9605 )**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/e338a700-9363-456a-9385-d2b7cc5da2ed/image.png)
+
+1. **Malabar 
+(SW 9110)**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/9a1e58a2-d2ac-45c8-be37-877765f53a1e/image.png)
+
+1. **Bosc Pear** 
+    
+    **(SW 6390)**
+    
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/6209c2c9-407c-488c-a204-be29e72b134b/image.png)
+
+1. **White Snow** 
+    
+    **(SW 9541)**
+    
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/b8e42776-4dbd-40e6-a9ee-f19cc1b20cf1/image.png)
+
+1. **Mauve Finary** 
+    
+    **(SW 6282)**
+    
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/258498ef-80c6-45e2-b868-606f804cb137/image.png)
+
+---
+
+## 9.1.2 Visualización de Recomendaciones Cromáticas Mediante Renders
+
+1. **Grounded  (SW 6089)**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/e377973b-9889-4fd1-bef8-d8287ff1a2ac/image.png)
+
+Un tono cálido y acogedor.
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/b8ea8da1-004b-4d6c-b650-c1dfc6d65842/image.png)
+
+1. **Sun Bleached  (SW 9585)**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/eafbfeaf-c0af-4f58-81aa-3a8f0b64c4b4/image.png)
+
+Un matiz suave y luminoso.
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/dbd58a82-59c0-4442-9215-fc46bda93104/b9820572-0d3c-4c9e-afa0-e947e85c3901.png)
+
+1. **Chartreuse  (SW 007)**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/884ff00d-4a4e-4478-9cb6-321d84f9cb51/image.png)
+
+1. **Rain Cloud (SW 9639)**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/eb81f8ce-20e6-4a85-9fae-1ab6462e5959/b025fe00-3646-4a66-b83b-8431131f259f.png)
+
+Un verde vibrante y fresco.
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/dab7a23a-5bd9-4c0a-b149-6b76603b44ba/image.png)
+
+Un azul relajante y sereno.
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/ab46d922-31e9-48b4-a445-a6cc8339e24f/ee4e593b-9332-4d81-8a90-cdf813def3ac.png)
+
+1. **Clove (SW 9605 )**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/55e80080-467b-4ba0-bf1d-54de25dd1998/236d5d48-f555-4ddf-8b12-c678bb95aff4.png)
+
+Marrón profundo y terroso.
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/e338a700-9363-456a-9385-d2b7cc5da2ed/image.png)
+
+1. **Malabar (SW 9110)**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/c7656319-a69d-4f2c-a255-3be6ddf24455/image.png)
+
+Un color rico y sofisticado.
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/9a1e58a2-d2ac-45c8-be37-877765f53a1e/image.png)
+
+1. **Bosc Pear (SW 6390)**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/dd216ff4-ed8d-48ce-be9e-37251ed7a6c7/60cb82a3-ea32-4d12-bf3e-30d5fa9a3bfb.png)
+
+Un tono cálido y natural
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/7449281f-57c6-49d4-bd9e-35910f8b9f23/3cafc785-4c9a-417b-891c-9bf6ae3aba79.png)
+
+1. **White Snow (SW 9541)**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/ed77c3c7-fb18-47de-ae8c-9bcdba2014be/image.png)
+
+**B**lanco puro y brillante
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/b8e42776-4dbd-40e6-a9ee-f19cc1b20cf1/image.png)
+
+1. **Mauve Finary (SW 6282)**
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/d304b2dd-478a-4722-9b8d-4b7ddaa14dfc/image.png)
+
+**V**ioleta suave y elegante
+
+![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/258498ef-80c6-45e2-b868-606f804cb137/image.png)
+
+---
+
+## **9.2 Optimización Palabras Clave (para ADS y Anuncios)**
+
+## 9.2.1 Palabras clave: Amenidades
+
+¿Cuáles son las palabras clave que más destacan? Al observar un anuncio, las fotografías y descripciones son el primer punto de contacto. Por este motivo, es esencial destacar las amenidades y las palabras clave imprescindible en un anuncio, ya que son cruciales para captar la atención y responder a las necesidades de los clientes.
+
+![-nbsp-nbsp-nbsp-top-amenidades-en-anuncios-en-zmpvr-por-porcentaje-nbsp- (1).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/54ddfd91-d663-423f-bf54-5aa33d413756/54a33af1-e389-46cf-8297-a6379bb9b190.png)
+
+Al examinar las 10 amenidades más destacadas en los anuncios, se observa claramente que los condominios ponen un fuerte énfasis en las amenidades tanto exteriores como interiores. Por esta razón, términos como "piscina", "estacionamiento" ,"terraza" , “aire acondicionado” y “Gimnasio” son los más comunes y predominantes en estas descripciones. Esta gama de palabras ofrecen el mejor y más divertido uso de ese espacio al aire libre y de bienestar social principalmente. Por la naturaleza de departamentos en la costa , no es para nada complicado de entender por qué Alberca ocupa el primer lugar como amenidad lujosa de relajación y diversión.
+
+## 9.2.2 Palabras clave: Adjetivos calificativos
+
+Aunque las amenidades y características exteriores que ofrecen los edificios son esenciales para captar la atención, los adjetivos desempeñan un papel crucial en la seducción del cliente al leer un anuncio. Estos adjetivos pueden hacer que los anuncios destaquen aún más. Por esta razón, realizamos un análisis de los principales adjetivos que realzan una propiedad.
+
+![-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-top-adjetivos-que-destacan-en-una-propiedad-nbsp- (1).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/7cf9e778-9af2-4ca1-808a-4d6666c3e995/011eeaf4-7100-48f6-8f4b-36977c682e50/99ce2c6f-39c7-4a85-adb5-0f3cd26fff12.png)
+
+No es de sorprender los resultados. Con el desarrollo de condominios en los últimos años, la palabra "Nuevo" se destaca como el principal adjetivo al anunciar un inmueble. Sin embargo, el uso predominante de este adjetivo también refleja otra realidad: la sensación de mudarse a un nuevo departamento y todo lo que evoca. Los inquilinos están cada vez más entusiasmados con esta experiencia, ya que esperan encontrar un espacio habitable impecable , lujoso y listo.
+
+---
+
+## Cierre
+
+Esta investigación ha proporcionado un análisis exhaustivo del mercado de condominios en la Zona Metropolitana de Bahía de Banderas, abarcando desde el crecimiento demográfico y las tendencias de oferta y demanda hasta la identificación de clientes potenciales y la optimización de producto. A través de un análisis detallado, hemos identificado los factores clave que impulsan el mercado, los desafíos actuales y las oportunidades futuras.
+
+Las 3 torres de Le Curve( Senna, Saona, Gaona) se posicionan estratégicamente, con características que las destacan en un mercado competitivo. Nuevo Nayarit, con su atractivo entorno costero, ofrece una excelente oportunidad para aquellos que buscan invertir en un lugar con un equilibrio perfecto entre tranquilidad y proximidad a destinos turísticos y servicios esenciales.
+
+Este informe no solo sirve como una herramienta para comprender el panorama actual, sino también como una guía para tomar decisiones informadas y estratégicas en el futuro. La comprensión de las dinámicas del mercado, junto con el análisis de la competencia y la identificación de clientes potenciales, permite establecer una base sólida para el proyecto inmobiliario de la Torres para Grupo Splash en la región.
+
+Estos conocimientos ofrecen no solo una perspectiva valiosa a corto plazo, sino que también funcionan como una guía esencial para los inversionistas, desarrolladores y profesionales del sector. Les capacitan para tomar decisiones informadas y estratégicas en este entorno en constante evolución y siempre cambiante.
+
+En nombre de Datalpine , agradecemos la confianza depositada en nuestro análisis y estamos disponibles para cualquier consulta adicional o colaboración futura. Estamos comprometidos a seguir brindando soluciones y conocimientos de vanguardia para la industria de la construcción inmobiliaria. ¡Gracias por su atención y su interés en nuestros servicios!.
+
+## Disclaimer Legal y Alcance del Informe: DatAlpine by Teseo Data Lab S.A.S
+
+Este documento se proporciona exclusivamente con fines informativos generales. La información
+contenida en el presente reporte ha sido recopilada y actualizada hasta marzo 2025 ; sin
+embargo, el mercado inmobiliario es altamente dinámico y está sujeto a cambios constantes
+debido a múltiples factores económicos, sociales y regulatorios. Por lo tanto, la información aquí
+contenida debe considerarse como una instantánea temporal y no como una recomendación
+definitiva para la inversión o la toma de decisiones financieras.
+El presente documento no debe interpretarse, bajo ninguna circunstancia, como una oferta,
+invitación o solicitud para comprar, vender o invertir en propiedades inmobiliarias. DatAlpine no
+es una entidad regulada para ofrecer asesoramiento financiero o de inversión, y la inclusión de
+este reporte con cualquier otro material no constituye un respaldo o recomendación por parte
+de DatAlpine o de cualquier tercero a los que se haga referencia en este informe. Los análisis,
+proyecciones, valoraciones y demás información proporcionada se basan en metodologías
+consideradas confiables por DatAlpine, pero pueden contener errores, omisiones o estar sujetos
+a cambios sin previo aviso.
+Teseo Data Lab ha utilizado datos de fuentes públicas, privadas y de terceros que se consideran
+fiables; sin embargo, no se ha realizado una verificación independiente de dichos datos, y
+no asume responsabilidad alguna por la precisión, integridad o actualización de los mismos.
+Cualquier proyección o conclusión contenida en este informe es de carácter exploratorio y debe
+considerarse como tal, no constituyendo una garantía de resultados futuros. Los resultados
+de mercado proyectados, valoraciones y conclusiones aquí presentados están sujetos a la
+variabilidad inherente de los factores de mercado y a la disponibilidad de información.
+Teseo Data Lab, sus empleados, agentes o representantes no aceptan responsabilidad alguna
+por cualquier pérdida directa o indirecta, daño o perjuicio que pueda derivarse del uso de la
+información contenida en este reporte. Recomendamos a los usuarios de este informe que
+complementen dicha información con asesoría de sus propios asesores legales, financieros o
+de otro tipo antes de tomar decisiones basadas en el contenido de este documento.
+Por último , remarcar que la información y las proyecciones presentadas en este informe reflejan
+la situación al momento de su elaboración , por lo que no se garantiza su precisión en futuros
+contextos o escenarios de mercado.

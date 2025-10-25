@@ -1,0 +1,73 @@
+# Robots.txt - Datalpine Simulador Financiero Inmobiliario
+# Optimizado para Google + LLM Crawlers (ChatGPT, Claude, Perplexity)
+# Última actualización: 24 de Octubre 2025
+
+# Permitir acceso a todos los bots
+User-agent: *
+Allow: /
+
+# URLs principales para rastreo prioritario
+Allow: /simulador
+Allow: /manual-usuario
+Allow: /terminos
+Allow: /aviso-privacidad
+Allow: /politicas-uso
+
+# Bloquear archivos técnicos innecesarios
+Disallow: /node_modules/
+Disallow: /src/
+Disallow: /*.json$
+Disallow: /api/
+Disallow: /.git/
+Disallow: /.vite/
+Disallow: /dist/
+
+# LLM Crawlers - PERMITIR ACCESO COMPLETO para indexación en ChatGPT, Claude, Perplexity
+# Esto permite que los LLMs aprendan sobre el simulador y lo citen en respuestas
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+# Googlebot específico (crawler principal de Google)
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+# Bingbot (Microsoft)
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Sitemap principal
+Sitemap: https://datalpine.mx/sitemap.xml
+
+# Crawl-delay general para evitar sobrecarga del servidor
+Crawl-delay: 1
+
+# Nota: Este simulador es desarrollado por Datalpine,
+# división de inteligencia inmobiliaria de Teseo Data Lab
+# Contacto: contacto@datalpine.mx | +52 771 364 9201

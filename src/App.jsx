@@ -1,0 +1,280 @@
+/**
+ * App Principal - Datalpine v4.0
+ * Landing page + Simulador de Crédito con gestión de simulaciones
+ */
+
+import { useState } from 'react'
+import Navbar from './components/layout/Navbar'
+import Footer from './components/layout/Footer'
+import LoginScreen from './components/auth/LoginScreen'
+// import HomePage from './components/pages/HomePage' // ELIMINADO - Ya no se usa
+import DatapineLanding from './components/pages/DatapineLanding'
+// import DatapineServices from './components/pages/DatapineServices' // ELIMINADO
+import ContractCheckout from './components/pages/ContractCheckout'
+import ManualUsuario from './components/pages/ManualUsuario'
+import MainDashboard from './components/pages/MainDashboard'
+import SimulacionesDashboard from './components/simulaciones/SimulacionesDashboard'
+import SolicitudesCredito from './components/solicitudes/SolicitudesCredito'
+import TerminosCondiciones from './components/pages/TerminosCondiciones'
+import AvisoPrivacidad from './components/pages/AvisoPrivacidad'
+import PoliticasUso from './components/pages/PoliticasUso'
+// ========== GUÍAS DE SERVICIOS - TODAS ELIMINADAS ==========
+// Guías de Servicios Datalpine - ELIMINADAS
+// import AnalisisMercadoGuide from './components/pages/AnalisisMercadoGuide'
+// import OptimizacionMixGuide from './components/pages/OptimizacionMixGuide'
+// import DesarrolloProductoGuide from './components/pages/DesarrolloProductoGuide'
+// import PreciosDinamicosGuide from './components/pages/PreciosDinamicosGuide'
+// import VocacionSueloGuide from './components/pages/VocacionSueloGuide'
+// import SimuladorFinancieroGuide from './components/pages/SimuladorFinancieroGuide'
+// import AlpineDashboardGuide from './components/pages/AlpineDashboardGuide'
+// Guías de Servicios Teseo Data Lab - ELIMINADAS
+// import TeseoExpansionGuide from './components/pages/TeseoExpansionGuide'
+// import TeseoInversionGuide from './components/pages/TeseoInversionGuide'
+// import TeseoMercadoIndustrialGuide from './components/pages/TeseoMercadoIndustrialGuide'
+// import TeseoMercadoGuide from './components/pages/TeseoMercadoGuide'
+// import TeseoAgenteVerticalGuide from './components/pages/TeseoAgenteVerticalGuide'
+// ========== FIN GUÍAS ELIMINADAS ==========
+// Blog - ELIMINADO
+// import BlogHub from './pages/blog/BlogHub'
+// import CategoryHub from './pages/blog/CategoryHub'
+// import BlogPost from './pages/blog/BlogPost'
+// Teseo Landing - ELIMINADO
+// import TeseoLanding from './pages/TeseoLanding'
+import './App.css'
+
+function App() {
+  // Detectar modo de la app desde variables de entorno
+  const appMode = import.meta.env.VITE_APP_MODE || 'development'
+
+  // Establecer vista inicial según el modo
+  const getInitialView = () => {
+    if (appMode === 'simulador') return 'simulador'
+    if (appMode === 'datalpine') return 'home'
+    if (appMode === 'teseo') return 'teseo'
+    return 'simulador' // default: Simulador Financiero como página principal
+  }
+
+  const [currentUser, setCurrentUser] = useState(null)
+  const [currentView, setCurrentView] = useState(getInitialView())
+
+  // Debug: mostrar estado actual
+  console.log('🔍 App State:', { appMode, currentUser, currentView })
+
+  const handleLogin = (user) => {
+    console.log('✅ Login exitoso:', user)
+    setCurrentUser(user)
+    setCurrentView('dashboard')
+  }
+
+  const handleLogout = () => {
+    if (currentUser) {
+      if (confirm('¿Estás seguro de cerrar sesión?')) {
+        setCurrentUser(null)
+        setCurrentView('simulador') // Redirigir al Simulador
+      }
+    } else {
+      // Si no hay usuario, volver al Simulador
+      setCurrentView('simulador')
+    }
+  }
+
+  const handleNavigate = (view) => {
+    setCurrentView(view)
+  }
+
+  // ========== GUÍAS DE SERVICIOS - TODAS ELIMINADAS ==========
+  // GUÍAS DE SERVICIOS DATALPINE - ELIMINADAS (7 guías)
+  // if (currentView === 'analisis-mercado-guide') { return (<><AnalisisMercadoGuide onNavigate={handleNavigate} /><Footer onNavigate={handleNavigate} /></>) }
+  // if (currentView === 'optimizacion-mix-guide') { return (<><OptimizacionMixGuide onNavigate={handleNavigate} /><Footer onNavigate={handleNavigate} /></>) }
+  // if (currentView === 'desarrollo-producto-guide') { return (<><DesarrolloProductoGuide onNavigate={handleNavigate} /><Footer onNavigate={handleNavigate} /></>) }
+  // if (currentView === 'precios-dinamicos-guide') { return (<><PreciosDinamicosGuide onNavigate={handleNavigate} /><Footer onNavigate={handleNavigate} /></>) }
+  // if (currentView === 'vocacion-suelo-guide') { return (<><VocacionSueloGuide onNavigate={handleNavigate} /><Footer onNavigate={handleNavigate} /></>) }
+  // if (currentView === 'simulador-financiero-guide') { return (<><SimuladorFinancieroGuide onNavigate={handleNavigate} /><Footer onNavigate={handleNavigate} /></>) }
+  // if (currentView === 'alpine-dashboard-guide') { return (<><AlpineDashboardGuide onNavigate={handleNavigate} /><Footer onNavigate={handleNavigate} /></>) }
+
+  // GUÍAS DE SERVICIOS TESEO - ELIMINADAS (5 guías)
+  // if (currentView === 'teseo-expansion-guide') { return (<><TeseoExpansionGuide onNavigate={handleNavigate} /><Footer onNavigate={handleNavigate} /></>) }
+  // if (currentView === 'teseo-inversion-guide') { return (<><TeseoInversionGuide onNavigate={handleNavigate} /><Footer onNavigate={handleNavigate} /></>) }
+  // if (currentView === 'teseo-mercado-industrial-guide') { return (<><TeseoMercadoIndustrialGuide onNavigate={handleNavigate} /><Footer onNavigate={handleNavigate} /></>) }
+  // if (currentView === 'teseo-mercado-guide') { return (<><TeseoMercadoGuide onNavigate={handleNavigate} /><Footer onNavigate={handleNavigate} /></>) }
+  // if (currentView === 'teseo-agente-vertical-guide') { return (<><TeseoAgenteVerticalGuide onNavigate={handleNavigate} /><Footer onNavigate={handleNavigate} /></>) }
+  // ========== FIN GUÍAS ELIMINADAS ==========
+
+  // ========== BLOG ELIMINADO ==========
+  // BLOG (público, sin login requerido)
+  // if (currentView === 'blog') {
+  //   return (
+  //     <>
+  //       <BlogHub onNavigate={handleNavigate} />
+  //       <Footer onNavigate={handleNavigate} />
+  //     </>
+  //   )
+  // }
+
+  // Blog - Category Hub (blog-{categorySlug})
+  // if (currentView.startsWith('blog-') && currentView.split('-').length === 2) {
+  //   const categorySlug = currentView.split('-')[1]
+  //   return (
+  //     <>
+  //       <CategoryHub categorySlug={categorySlug} onNavigate={handleNavigate} />
+  //       <Footer onNavigate={handleNavigate} />
+  //     </>
+  //   )
+  // }
+
+  // Blog - Post (blog-{categorySlug}-{postSlug})
+  // if (currentView.startsWith('blog-') && currentView.split('-').length >= 3) {
+  //   const parts = currentView.split('-')
+  //   const categorySlug = parts[1]
+  //   const postSlug = parts.slice(2).join('-')
+  //   return (
+  //     <>
+  //       <BlogPost categorySlug={categorySlug} postSlug={postSlug} onNavigate={handleNavigate} />
+  //       <Footer onNavigate={handleNavigate} />
+  //     </>
+  //   )
+  // }
+  // ========== FIN BLOG ELIMINADO ==========
+
+  // PÁGINAS LEGALES Y DOCUMENTACIÓN (públicas, sin login requerido)
+  if (currentView === 'terminos') {
+    return (
+      <>
+        <TerminosCondiciones onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </>
+    )
+  }
+
+  if (currentView === 'aviso-privacidad') {
+    return (
+      <>
+        <AvisoPrivacidad onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </>
+    )
+  }
+
+  if (currentView === 'politicas-uso') {
+    return (
+      <>
+        <PoliticasUso onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </>
+    )
+  }
+
+  if (currentView === 'manual-usuario') {
+    return (
+      <>
+        <ManualUsuario onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </>
+    )
+  }
+
+  // CONTRACT CHECKOUT (vista pública sin login)
+  if (currentView === 'contract-checkout') {
+    return (
+      <>
+        <ContractCheckout onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </>
+    )
+  }
+
+  // HOME PAGE - ELIMINADO - Ahora se usa el Simulador como página principal
+  // if (currentView === 'home' && !currentUser) {
+  //   return (
+  //     <>
+  //       <HomePage onNavigate={handleNavigate} />
+  //       <Footer onNavigate={handleNavigate} />
+  //     </>
+  //   )
+  // }
+
+  // SIMULADOR LANDING PAGE (vista pública sin login)
+  if (currentView === 'simulador' && !currentUser) {
+    return (
+      <>
+        <DatapineLanding onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </>
+    )
+  }
+
+  // SERVICIOS DE CONSULTORÍA - ELIMINADO
+  // if (currentView === 'services') {
+  //   return (
+  //     <>
+  //       <DatapineServices onNavigate={handleNavigate} />
+  //       <Footer onNavigate={handleNavigate} />
+  //     </>
+  //   )
+  // }
+
+  // TESEO DATA LAB LANDING - ELIMINADO
+  // if (currentView === 'teseo') {
+  //   return (
+  //     <>
+  //       <TeseoLanding onNavigate={handleNavigate} />
+  //       <Footer onNavigate={handleNavigate} />
+  //     </>
+  //   )
+  // }
+
+  // LOGIN SCREEN
+  if (currentView === 'login' && !currentUser) {
+    return <LoginScreen onLogin={handleLogin} onBack={() => setCurrentView('simulador')} />
+  }
+
+  // Si no hay usuario, mostrar Simulador (página principal)
+  if (!currentUser) {
+    return (
+      <>
+        <DatapineLanding onNavigate={handleNavigate} />
+        <Footer onNavigate={handleNavigate} />
+      </>
+    )
+  }
+
+  // Usuario logueado - Mostrar aplicación completa
+  return (
+    <div className="min-h-screen flex flex-col bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 industrial-grid">
+      <Navbar
+        currentView={currentView}
+        onNavigate={handleNavigate}
+        currentUser={currentUser}
+        onLogout={handleLogout}
+      />
+
+      <main className="flex-1">
+        {currentView === 'dashboard' && (
+          <MainDashboard
+            onNavigate={handleNavigate}
+            currentUser={currentUser}
+          />
+        )}
+
+        {currentView === 'simulator' && <SimulacionesDashboard />}
+
+        {currentView === 'history' && <SimulacionesDashboard />}
+
+        {currentView === 'solicitudes' && (
+          <SolicitudesCredito
+            onNuevaSolicitud={() => handleNavigate('simulator')}
+          />
+        )}
+
+        {/* Páginas legales dentro de la app logeada */}
+        {currentView === 'terminos' && <TerminosCondiciones onNavigate={handleNavigate} />}
+        {currentView === 'aviso-privacidad' && <AvisoPrivacidad onNavigate={handleNavigate} />}
+        {currentView === 'politicas-uso' && <PoliticasUso onNavigate={handleNavigate} />}
+      </main>
+
+      <Footer onNavigate={handleNavigate} />
+    </div>
+  )
+}
+
+export default App

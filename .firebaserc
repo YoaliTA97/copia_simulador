@@ -1,0 +1,20 @@
+{
+  "projects": {
+    "default": "tu-proyecto-firebase-id"
+  },
+  "targets": {
+    "tu-proyecto-firebase-id": {
+      "hosting": {
+        "simulador": [
+          "simulador-datalpine"
+        ],
+        "datalpine": [
+          "datalpine-web"
+        ],
+        "teseo": [
+          "teseo-data-lab"
+        ]
+      }
+    }
+  }
+}

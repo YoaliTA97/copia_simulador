@@ -1,0 +1,833 @@
+---
+
+Resumen Ejecutivo
+
+1 Introducción
+
+2 Metodología
+
+2.1 Fuente de Datos
+2.2 Herramientas Analíticas
+2.3 Proceso de Recopilación y Análisis
+2.4 Limitaciones del Estudio
+
+3 Visión General del Mercado
+
+3.1 Dinamismo Urbano e Inmobiliario
+
+4 Análisis Demográfico 
+
+4.1 Visión General Sociodemografíco
+
+5 Perspectiva Inmobiliaria
+
+5.1 Ficha Técnica de las Casas
+
+5.2 Matriz Comparativa por Modelo
+
+6 Segmentación y Oferta
+
+6.1 Clasificación de Mercado para una Mejor Comprensión
+
+6.2 Precios Promedio por Percentiles
+
+6.3 Distribución de Segmentos
+6.4 Cambios en Oferta 
+6.5 Cambio de Precios Promedio 
+
+8 Créditos Hipotecarios
+
+9  Identificación de Cliente Potencial
+
+10 Análisis de la Competencia
+
+Disclaimer
+
+---
+
+# Resumen Ejecutivo
+
+Este reporte analiza las dinámicas  del mercado inmobiliario en Tulancingo de Bravo, Hidalgo hasta Julio de 2025 enfocándose en desarrollos de vivienda unifamiliar dirigidos a compradores de medio y alto poder adquisitivo. A través de un análisis exhaustivo de datos sociodemográficos, tendencias de mercado ,oferta y competencia. Se identifican las siguientes oportunidades clave:
+
+## Demanda Creciente y estabilidad de oferta Nueva:
+
+El estudio revela una **dinámica positiva en la demanda de vivienda unifamiliar** en Tulancingo, sostenida por una población en crecimiento y una proporción relevante de hogares con ingresos superiores a $14,000 mensuales. Esta demanda se ve fortalecida por:
+
+- Un **alto interés por vivienda con jardín, estacionamiento , mayor privacidad y seguridad.**
+- La existencia de una **oferta limitada de proyectos con características premium** en el rango de $1.5M a $3M MXN, lo que crea un nicho de oportunidad.
+- El **ritmo de nuevas construcciones** en residenciales y fraccionamiento , apesar de haber aumentado en el ultimo año , aún persiste cuota de mercado que permite evitar la saturación, generando un equilibrio que favorece a los desarrollos bien posicionados.
+
+En este contexto, Rancho Nuevo se perfila como una propuesta de alto valor, gracias a su combinación de ubicación estratégica y amenidades orientadas al confort familiar.
+
+---
+
+# 1 Introducción
+
+El reporte aborda temas fundamentales para la planificación estratégica, como la dinámica histórica de oferta , los niveles de saturación del mercado, los rangos de precios y las oportunidades de inversión. Además, identifica clientes potenciales  y analiza factores clave como la optimización de las casas y la dinámica de precios que influyen. 
+
+Más allá de evaluar la posición actual del mercado, este informe identifica áreas de oportunidad específicas para los condominios de **Rancho Nuevo**  y presenta estrategias prácticas para maximizar el valor de sus proyectos. Desde un análisis exhaustivo de la competencia hasta recomendaciones para optimizar productos, este documento se posiciona como una herramienta indispensable para aumentar el éxito en un mercado inmobiliario
+
+A continuación, exploraremos en detalle los hallazgos más relevantes y cómo estos pueden traducirse en ventajas competitivas para **Rancho Nuevo**, uno de sus desarrollos estratégicos clave. Este análisis está diseñado para fortalecer las oportunidades , maximizando el impacto en el mercado y asegurando su posición competitiva en el sector inmobiliario.
+
+---
+
+# 2 Metodología
+
+La elaboración de este reporte se basó en un enfoque metodológico riguroso, diseñado para garantizar la precisión y relevancia de los hallazgos presentados. A continuación, se detallan los principales elementos de la metodología aplicada:
+
+## **2.1 Fuentes de Datos**
+
+- **Bases de Datos del Mercado Inmobiliario:** Se utilizaron registros actualizados de plataformas especializadas en bienes raíces, incluyendo portales inmobiliarios, datos de asociaciones inmobiliarias y bases de datos locales.
+- **Estudios Demográficos:** Información proveniente del INEGI, El Sistema Nacional de Información e Indicadores de Vivienda (SNIIV) , BANXICO y  estadísticas locales para analizar características poblacionales y patrones de consumo.
+- **Análisis Comparativo de la Competencia:** Evaluación de ofertas de desarrollos similares en Tulancingo de Bravo, Hidalgo, con énfasis en precios, ubicación y características.
+
+## **2.2 Herramientas Analíticas**
+
+- **Análisis Estadístico:** Uso de herramientas como Excel y Python para procesar grandes volúmenes de datos, identificar tendencias y calcular indicadores clave.
+- **Modelos de Visualización:** Implementación de gráficos y matrices que faciliten la interpretación de datos.
+- **Técnicas de Geolocalización:** Aplicación de software de mapeo para evaluar la accesibilidad y conectividad de los desarrollos en la región.
+
+## **2.3 Proceso de Recopilación y Análisis**
+
+- **Identificación de Objetivos:** Determinar las preguntas clave que el reporte debe responder para apoyar decisiones estratégicas.
+- **Recopilación de Datos:** Consolidación de información relevante de fuentes primarias y secundarias.
+- **Validación de Información:** Verificación de consistencia y precisión mediante cruces de datos y consultas con expertos locales.
+- **Interpretación de Resultados:** Análisis detallado de los datos para extraer insights accionables, incluyendo comparativas y proyecciones.
+
+## **2.4 Limitaciones del Estudio**
+
+Aunque se adoptó un enfoque exhaustivo, algunas limitaciones incluyen:
+
+- **Disponibilidad de Datos:** Algunas fuentes no proporcionan información en tiempo real, lo que puede influir en la actualidad de ciertos análisis.
+- **Factores Externos:** Cambios en la economía local pueden afectar las tendencias proyectadas.
+- **Geográfica:** El análisis se enfoca en la Zona Metropolitana de Tulancingo de Bravo , que incluye el municipio de Tulancingo, Santiago Tulantepec y Cuatepec de Hinojosa.
+
+---
+
+**Nota:** La metodología fue diseñada para garantizar que este reporte sea una herramienta confiable para la toma de decisiones estratégicas en el sector inmobiliario.
+
+---
+
+# 3 Visión General del Mercado
+
+## 3.1 **Dinamismo Urbano e Inmobiliario**
+
+La ciudad de Tulancingo atraviesa un acelerado crecimiento demográfico, superando los 287,000 habitantes en 2024. Este aumento se ha visto impulsado por la fuerza de sus actividades agrícolas, comerciales e industriales, dando lugar a la conformación de la Zona Metropolitana de Tulancingo en conjunto con los municipios de Santiago Tulantepec y Cuautepec de Hinojosa.
+
+Este desarrollo ha fortalecido la economía local, elevando la calidad de vida mediante la mejora de servicios públicos. Como resultado, se han iniciado nuevos proyectos inmobiliarios que expanden el entorno urbano y consolidan a Tulancingo como una opción estratégica en Bienes Raíces.
+
+En julio, la oferta inmobiliaria registró una disminución del 8.6% respecto al mes anterior, con un total de 186 inmuebles disponibles. Sin embargo, a pesar de la caída en casas particulares, ha aumentado la publicación de viviendas en fraccionamientos, posicionando este modelo como el más adecuado para la región.
+
+El precio promedio de las propiedades se ubica en MXN $1,720,000, lo que representa un incremento de **+12.5%**  en comparación con el mismo periodo de 2024, símbolo de la **plusvalía** propia de la Ciudad.
+
+La parte crediticia atraviesa un buen momento , ya que durante el último año se han registrado 618 Créditos Hipotecarios, es decir , un aumento del +6% respecto al mismo periodo de 2023.
+
+<aside>
+💡 📍 **Región:** Zona Metropolitana de Tulancingo
+****🎯 **Oferta:** 186 Inmuebles en ****Julio
+ (-8.6% respecto al mes anterior)
+[****](https://docs.google.com/spreadsheets/d/1bUuVEVCSjDdUFvSyhHkokCHUKWAp94KYnk1BLjWJPMI/edit?usp=share_link)🥅 **Venta Estimada <**2 trimestres
+****🏡 **Precio Promedio:** MXN $1,720,000
+🔳 **Precio M2 Promedio:** MXN $12,889
+
+</aside>
+
+<aside>
+💡 👩‍👩‍👧‍👧 **Población:** 287,403 ****Individuos   
+👷**Fuerza Laboral:** 122,291 Trabajadores 
+💵**Salario Promedio:** MXN $8,640 
+💳 Financiamiento : 618 Créditos
+
+</aside>
+
+---
+
+# 4 Análisis Demográfico
+
+## 4.1 Visión General Sociodemografíco
+
+El mercado de la ***Zona Metropolitana de Tulancingo*** ha experimentado un crecimiento poblacional significativo en los últimos 24 años, aumentando un +48.42% su población en el periodo 2000-2024. Esta zona está compuesta por:
+
+- **Tulancingo de Bravo:** 180,013 habitantes en 2024
+- **Cuautepec de Hinojosa:** 64,286 habitantes en 2024
+- **Santiago Tulantepec de Lugo Guerrero:** 43,104 habitantes en 2024
+
+                                    Figura 4.1.1 Pirámide Poblacional de Tulancingo de Bravo
+
+![13077_Tulancingo_de_Bravo_2025_page-0001.jpg](attachment:c3def0f8-d72b-41db-8529-7336bb2cb251:13077_Tulancingo_de_Bravo_2025_page-0001.jpg)
+
+---
+
+# 5 Perspectiva Inmobiliaria
+
+## 5.1 Ficha Técnica de las Casas
+
+Para conocer y contextualizar el producto, hemos recopilado información sobre las casas que comercializan. Destacamos que se trata de Casas Unifamiliares con distintas amenidades y con todos los servicios, situados dentro de un fraccionamiento privado. Presentamos a continuación un resumen en las siguientes columnas: 
+
+# 🏡1. **Tenerife**
+
+![RENDER FACHADA 2ps.jpg](attachment:1c73e1f7-d0bd-4b6f-b8a5-ba7444f8dc90:RENDER_FACHADA_2ps.jpg)
+
+| **💵Precio:** | **$1,565,000.00** |
+| --- | --- |
+| **💶Precio por m²:** | $ 20,962.5 |
+| **🔳 Terreno:** | 120 m² |
+| **📐 Construcción:** | 80 m² |
+| **🛌🏽 Recámaras** | 2 |
+| **🛁 Baños** | 1.5 |
+| **🚘 Estacionamientos** | 2 |
+
+### Amenidades
+
+- 🌳 Área verde
+- 🌿 Parque lineal
+- 🎠 Juegos infantiles
+- 🧘‍♀️ Zona Wellness
+- 🏋️‍♂️ Ejercitadores
+- 🐶 Dog Park
+- 🚴‍♂️ Ciclopista
+
+# 🏠2. **Pontevedra**
+
+![FACHADA 02 ps (1).jpg](attachment:988f2fcd-b6fa-44a7-8548-4e8d158ea48e:FACHADA_02_ps_(1).jpg)
+
+| **💵Precio:** | **$1,760,000.00** |
+| --- | --- |
+| **💶Precio por m²:** | $ 17,857.14 |
+| **🔳 Terreno:** | 120 m² |
+| **📐 Construcción:** | 105 m² |
+| **🛌🏽 Recámaras** | 3 |
+| **🛁 Baños** | 1.5 |
+| **🚘 Estacionamientos** | 2 |
+
+### Amenidades
+
+- 🌳 Área verde
+- 🌿 Parque lineal
+- 🎠 Juegos infantiles
+- 🧘‍♀️ Zona Wellness
+- 🏋️‍♂️ Ejercitadores
+- 🐶 Dog Park
+- 🚴‍♂️ Ciclopista
+
+# **☀️3. Marbella**
+
+![FACHADA 02 PS (1) (1).jpg](attachment:d5ed1464-bd1b-4d91-a5ca-fb4555d6cda1:FACHADA_02_PS_(1)_(1).jpg)
+
+| **💵Precio:** | **$1,850,000.00** |
+| --- | --- |
+| **💶Precio por m²:** | $ 18,000 |
+| **🔳 Terreno:** | 120 m² |
+| **📐 Construcción:** | 105 m² |
+| **🛌🏽 Recámaras** | 3 |
+| **🛁 Baños** | 2 |
+| **🚘 Estacionamientos** | 2 |
+
+### Amenidades
+
+- 🌳 Área verde
+- 🌿 Parque lineal
+- 🎠 Juegos infantiles
+- 🧘‍♀️ Zona Wellness
+- 🏋️‍♂️ Ejercitadores
+- 🐶 Dog Park
+- 🚴‍♂️ Ciclopista
+
+# 🌑4.**Navarra**
+
+![RENDER FACHADA 02ps.jpg](attachment:ab1bfabc-be21-4b22-8d1a-4cbff49c228c:RENDER_FACHADA_02ps.jpg)
+
+| **💵Precio:** | $**2,625,000.00** |
+| --- | --- |
+| **💶Precio por m²:** | $ 15,433.52 |
+| **🔳 Terreno:** | 120 m² |
+| **📐 Construcción:** | 173 m² |
+| **🛌🏽 Recámaras** | 4 |
+| **🛁 Baños** | 3.5 |
+| **🚘 Estacionamientos** | 2 |
+
+### Amenidades
+
+- 🤽🏽‍♂️ Alberca
+- 🥩 Zona de asador
+- 🚻 Baños
+- 🌳 Área Verde
+
+## 5.2 Matriz Comparativa por Modelo
+
+|  | 🏡 **Tenerife** | 🏠 **Pontevedra** | **☀️ Marbella** | 🌑 **Navarra** |
+| --- | --- | --- | --- | --- |
+| **💵Precio:** | **$1,565,000.00** | **$1,760,000.00** | $1,850,000.00 | $2,625,000.00 |
+| **💶Precio por m² Terreno:** | $13,041.66 | $14,666.66 | $15,416.66 | $21,875 |
+| **💶Precio por m² Construcción:** | $19,562.5 | $22,000 | $23,125 | $32,812.5 |
+| **🔳 Terreno:** | 120 m² | 120 m² | 120 m² | 120 m²  |
+| **📐 Construcción:** | 80 m² | 105 m² | 105 m² | 173 m² |
+| **🛌🏽 Recámaras** | 2 | 3 | 3 | 4 |
+| **🛁 Baños** | 1.5 | 1.5 | 2 | 3.5 |
+| **🚘 Estacionamientos** | 2 | 2 | 2 | 2 |
+
+---
+
+# 6 Segmentación y Oferta
+
+## 6.1 **Clasificación de Mercado para una Mejor Comprensión**
+
+Su propósito se fundamenta en proporcionar una visión clara y específica de los diferentes rangos de precios en el mercado inmobiliario, facilitando así la identificación de tendencias. Para lograrlo, el mercado se divide en segmentos, cada uno asignado a una letra que representa un rango de precios específico (E, D, C, B, A, S), una vez hecho , se fragmenta en  subsegmentos de tres niveles (1, 2, 3), para un análisis más detallado.
+
+La clasificación se realiza de la siguiente manera:
+
+**Mercado E** 
+
+- **E1 (Menor a $500 mil)**
+- **E2 ($500 mil-$750 mil)**
+- **E3 ($750 mil -$1M)**
+
+**Mercado D**
+
+- **D1 ($1M -$1.25M)**
+- **D2 ($1.25M -$1.5M)**
+- **D3 ($1.5M -$1.75M))**
+
+**Mercado C**
+
+- **C1 ($1.75M -$2M)**
+- **C2 ($2M -$2.25M)**
+- **C3 ($2.25M -$2.5M)**
+
+**Mercado B**
+
+- **B1 ($2.5M -$2.75M)**
+- **B2 ($2.75M -$3M)**
+- **B3 ($3M - $3.25M)**
+
+**Mercado L**
+
+- **L1 ($12M-$14M)**
+- **L2 ($14M-$16M)**
+- **L3 ($16M-$18M)**
+- **L+($18M-$22M)**
+- **ELITE (>$22M)**
+
+**Mercado A**
+
+- **A1 ($3.25M -$3.5M)**
+- **A2 ($3.5M -$3.75)**
+- **A3 ($3.75M -$4M)**
+
+**Mercado S**
+
+- S1 **($4M -$6M)**
+- **S2 ($6M-$8M)**
+- **S3 ($8M-$12M)**
+
+---
+
+## 6.2 Desglosando el Mercado Inmobiliario de Tulancingo de Bravo: Precios Promedio por Percentiles
+
+Figura 6.2.1 Grafica lineal de Percentiles de Valores de  Propiedades de Tulancingo de Bravo
+
+![image.png](attachment:37fe1330-c044-4dcd-a25e-8b30986440e8:image.png)
+
+Un **percentil** representa el **porcentaje de propiedades con valores por debajo de un precio específico**. Por ejemplo, si una casa está en el **percentil 80**, significa que su precio supera al 80% del resto de las propiedades del mercado. En este sentido, el **Gráfico 4** permite analizar la distribución de precios en el mercado inmobiliario de **Tulancingo de Bravo**, identificando segmentos accesibles, medios y de alta gama.
+
+### **Identificación de Tendencias**
+
+La gráfica muestra que:
+
+- El 50% de las propiedades cuesta menos de $790,000.
+- El 60% está por debajo de $1,056,000, lo que marca el límite del mercado medio.
+- El percentil 80 ($1,684,000) señala el inicio del mercado premium, mientras que el percentil 90 ($2,500,000) concentra el 10% más costoso del mercado.
+
+### **Análisis Comparativo: Nuevos Modelos de Rancho Nuevo**
+
+Los nuevos modelos de **Rancho Nuevo** destacan por su ubicación dentro de los percentiles más altos del mercado, consolidando su posición como desarrollo exclusivo. A continuación, se muestra su ubicación relativa en la distribución de precios:
+
+🏠**Modelo Tenerife**: **$1,677,000**
+
+→ Se encuentra justo por debajo del **percentil 80**
+
+→ Supera al 79% del mercado, posicionándose como una propiedad de alto valor.
+
+🏠**Modelo Pontevedra: $1,875,000**
+
+→ Se ubica entre los **percentiles 80 y 85**
+
+→ Forma parte del 20% más costoso del mercado, reflejando exclusividad.
+
+🏠**Modelo Marbella: $1,890,000**
+
+→ También entre los **percentiles 80 y 85**
+
+→ Comparte segmento con Pontevedra, lo que refuerza la consistencia de la oferta premium.
+
+🏠**Modelo Navarra** : **$2,670,000**
+
+→ Se sitúa **por encima del percentil 90**
+
+→ Esta propiedad pertenece al **10% más exclusivo del mercado**, una clara opción de lujo residencial.
+
+---
+
+## 6.3 Distribución de segmentosB
+
+Figura 6.3.1 Grafica de barras de Distribución de Mercados en Tulancingo de Bravo
+
+![image.png](attachment:caa8cad0-4191-430c-9a5d-511042def2aa:image.png)
+
+En esta sección, presentamos un análisis detallado de la distribución de los mercados en la zona de Tulancingo. Los segmentos generales de interés son aquellos donde se encuentran las casas de Rancho Nuevo : 
+
+# 🏡**Tenerife**
+
+> **Segmento D**  (Casas entre 1 Millón y 1.75 millones)
+> 
+> 
+> Representa el 22.93% de la oferta total del mercado inmobiliario de la ciudad
+> 
+> **Características promedio**
+> 
+> - **💵Precio promedio: $1,630,564.00**
+> - **🛌🏽 Recámaras: 3**
+> - **🛁 Baños: 2**
+> - **🚘 Estacionamientos: 2**
+
+# 🏠**Pontevedra**
+
+# **☀️Marbella**
+
+> **El mercado C**  (Casas entre 1.75 Millones -2.5 Millones)
+
+**Características promedio**
+Representa el 7.64% de la oferta total del mercado inmobiliario. En promedio, las casas de este rango de precios tienen:
+> 
+> - **💵Precio: $1,855,050.00**
+> - **🛌🏽 Recámaras: 3**
+> - **🛁 Baños: 2**
+> - **🚘 Estacionamientos: 2**
+
+# 🌑 **Navarra**
+
+> **El mercado B** (Casas entre 2.5 Millones -3.25 Millones):
+
+**Características promedio**
+Representa el 4.46% de la oferta total del mercado inmobiliario. En promedio, las casas de este rango de precios tienen:
+> 
+> - **💵Precio:** $2,539,000.00
+> - **🛌🏽 Recámaras:** 4
+> - **🛁 Baños:** 3
+> - **🚘 Estacionamientos: 2**
+
+## **6.4 Cambios en Oferta**
+
+**Presentamos en una temporalidad, los fluctuaciones en la oferta de venta de propiedades en la ciudad en la siguiente matriz:**
+
+![RN8Fz--span-class-notion-enable-hover-data-token-index-0-style-color-rgb-50-48-44-isolation-auto-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-cambios-en-oferta-en-los-segmentos-de-inter-s-en-t (1).png](attachment:430889e2-b7f9-4f51-b8ef-f560c1ab68be:RN8Fz--span-class-notion-enable-hover-data-token-index-0-style-color-rgb-50-48-44-isolation-auto-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-cambios-en-oferta-en-los-segmentos-de-inter-s-en-t_(1).png)
+
+| Segmento | Diciembre 2024 | Enero 2025 | Febrero 2025 | Marzo 2025 | Abril 2025 | Mayo 2025 | Junio 2025 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Mercado D3 (**$1.5M -$1.75M)** | 6 | 7 | 7 | 9 | 9 | 9 | 6 |
+| Mercado C1 **(1.75M-2M)** | 4 | 6 | 8 | 7 | 6 | 6 | 4 |
+| Mercado B1  **(2.5M-2.75M)** | 3 | 3 | 3 | 3 | 3 | 3 | 2 |
+- **Para el Mercado D3 (Segmento de Tenerife y Pontevedra): La oferta actual es de 6 viviendas.**
+- Para el Mercado **C1** (Segmento de **Marbella**) **La oferta actual es de 4 viviendas.**
+- **Para el Mercado B1 (Segmento de Navarra) La oferta actual es de 2 viviendas.**
+
+Como podemos observar, la caída está vinculada con los cambios en la oferta de propiedades, la cual ha mostrado una desaceleración en los últimos dos meses.”
+
+## **6.5 Cambio de Precios promedio**
+
+![dkQ6T--span-class-notion-enable-hover-data-token-index-0-style-color-rgb-50-48-44-isolation-auto-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-evoluci-n-del-precio-promedio-de-casas-en-tulancin (2).png](attachment:3300b0a5-0e3d-46b7-b07b-26cf5970beeb:dkQ6T--span-class-notion-enable-hover-data-token-index-0-style-color-rgb-50-48-44-isolation-auto-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-nbsp-evoluci-n-del-precio-promedio-de-casas-en-tulancin_(2).png)
+
+El precio promedio tiende a aumentar principalmente por un incremento en la plusvalía propia en las propiedades del mercado inmobiliario de Tulancingo de Bravo . En Junio de 2025 el valor medio de una casa fue de **MXN $1,720,000 y una plusvalía de +12.5% durante el ultimo año.** 
+
+---
+
+# 7 Demanda y Salarios
+
+## 7.1 Mercado Salario promedio por Pareja
+
+De acuerdo con nuestro análisis de mercado inmobiliario, el promedio salarial de parejas en el municipio de Tulancingo es un factor crítico en la evaluación del mercado potencial de compradores de vivienda para el año 2025.Al examinar los datos, el **44.04%** percibe menos de **$12,000** pesos mensuales. En particular, se observó que el **15.90%** de las parejas ganan más de **$25,000** pesos mensuales, lo que sugiere que el segmento de vivienda accesible y asequible tiene una demanda importante en esta zona. Estos hallazgos indican que las empresas inmobiliarias deben prestar especial atención a las necesidades y preferencias de este mercado en sus estrategias comerciales y de desarrollo de proyectos.
+
+| Clasificación del Mercado | Porcentaje de Representación |
+| --- | --- |
+| G | 6.42% |
+| F | 12.84% |
+| F1 | 24.77% |
+| E | 19.27% |
+| E1 | 13.46% |
+| D | 7.34% |
+| D1 | 4.59% |
+| C | 2.45% |
+| C1 | 3.06% |
+| B | 1.83% |
+| B1 | 0.92% |
+| A | 2.14% |
+| A1 | 0.00% |
+| S | 0.92% |
+
+| Clasificación Mercado | Rango de Ingresos (Medido en MXN) |
+| --- | --- |
+| G | Menor a $5000 |
+| F | De $5001 a $8000 |
+| F1 | De $8001 a $12,000 |
+| E | De $12,001 a $16,000 |
+| E1 | De $16,001 a $20,000 |
+| D | De $20,001 a $25,000 |
+| D1 | De $25,001 a $30,000 |
+| C | De $30,001 a $35,000 |
+| C1 | De $35,001 a $40,000 |
+| B | De $40,001 a $45,000 |
+| B1 | De $45,001 a $50,000 |
+| A | De $50,001 a $55,000 |
+| A1 | De $55,001 a $60,000 |
+| S | Mayor a $60,001 |
+
+---
+
+## 7.2 Masa salarial por pareja
+
+Esta gráfica es una representación visual del volumen total de salarios por pareja anuales, segmentados por categorías. En otras palabras, nos muestra cómo se divide el dinero ganado neto entre diferentes tipos de trabajos y ocupaciones. De un vistazo, podemos comprender cómo se distribuye este volumen salarial en diferentes niveles de ingresos, lo que proporciona una visión completa de la estructura salarial en nuestro mercado laboral.
+
+![image.png](attachment:ce066e2d-7e02-43fc-973e-6e73a7d61ba4:image.png)
+
+---
+
+## 8 Créditos Hipotecarios
+8.1 Financiamiento de 2024-2025
+
+Para una visión más detallada del mercado de créditos inmobiliarios, se destaca que d**e Mayo de 2024 hasta Abril de 2025** se ha registrado un total de 384 ****créditos por un valor combinado de **$303,634,377.** De estos:
+
+- **93** créditos fueron para viviendas nuevas
+- **152** créditos fueron para viviendas usadas
+- **108** créditos de mejoramiento
+- **31** créditos para otros programas.
+
+| **Data** | **Total** | **Valor combinado** |
+| --- | --- | --- |
+| Créditos Totales | 384 | MXN $303 M |
+| Vivienda Nueva | 93 | MXN $114 M |
+| Mejoramiento | 108 | MXN 5.3 M |
+| Vivienda Usada | 152 | MXN $151 M |
+| Otros Programas | 31 | MXN $31 M |
+
+En cuanto a la distribución de créditos por modalidad, se registraron:
+
+- **260** créditos en **INFONAVIT**
+- 58 créditos en la Comisión Nacional Bancaria y de Valores (CNBV)
+- **57** créditos en **FOVISSSTE**
+- **9** créditos en la **Sociedad Hipotecaria Federal (SHF)**
+
+| Organismo | Total | Valor |
+| --- | --- | --- |
+| **Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT)** | 260 | MXN $143 M |
+| **Comisión Nacional Bancaria y de Valores (CNBV)** | 58 | MXN $92 M |
+| **Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado (FOVISSSTE)** | 57 | MXN $67 M |
+| **Sociedad Hipotecaria Federal (SHF)** | 9 | MXN $0.00 |
+
+Una UMA  es una medida de actualización en pesos mexicanos en 2025 y mensualmente tiene un valor de **$3,439.46**  
+En lo que respecta a la distribución de créditos por ingreso y tipo de vivienda, se observa que para la modalidad **vivienda nueva**, se registraron los siguientes datos:
+
+| **Data** | Ingresos (UMA´s) | Ingresos ( MXN) | Suma ( MXN) | **Total Créditos** | Promedio de **Valor** |
+| --- | --- | --- | --- | --- | --- |
+| Vivienda Nueva | ≤ a 2.6  | Menor a MXN $8,942.596  | $12,104,332.00 | 9 | $1,344,925.78 |
+| Vivienda Nueva | 2.61 a 4.00  | MXN $8,976.99 a $13,757.84 | $7,128,638.81 | 9 | $792,070.98 |
+| Vivienda Nueva | 4.01 a 6.00 | MXN $13,792.23 a $20,636.76  | $18,929,697.88 | 22 | $860,440.81 |
+| Vivienda Nueva | 6.01 a 9.00 | MXN $20,671.15 a $30,955.14  | $16,455,756.07 | 17 | $967,985.65 |
+| Vivienda Nueva | 9.01 a 12.00 | MXN $30,989.53 a $41,273.52  | $19,774,117.60 | 12 | $1,647,843.13 |
+| Vivienda Nueva | > de 12  | Mayor a MXN $41,273.52 | $40,286,693.56 | 24 | $1,678,612.23 |
+
+El promedio de crédito para casa nueva fue de $1,233,109.95 ****y para casa usada fue de **$997,851.94.**
+
+| Promedio de Crédito | Valor |
+| --- | --- |
+| Casa nueva | $1,233,109.95 |
+| Casa usada | $997,851.94 |
+
+## 8.2 Variaciones históricas (2022-2025)
+
+### Resumen Comparativo Anual
+
+![output (66).png](attachment:0d495467-712f-4173-8ec7-812a8ee5a011:output_(66).png)
+
+| Periodo | Total Créditos | Monto Total Otorgado | Porcentaje de Variación 
+(Total Créditos) |
+| --- | --- | --- | --- |
+| 2022–2023 | 299 | MXN $267 M | — |
+| 2023–2024 | 323 | MXN $282 M | +8.02% |
+| 2024–2025 | 384 | MXN $303 M | +18.88% |
+
+> El número total de créditos creció de 299 a 384 en 3 años (+26.9%). El monto total otorgado sigue aumentando (+13.5% acumulado), lo que sugiere mayor actividad hipotecaria, aunque con un cambio en el perfil del crédito.
+> 
+
+### Distribución por tipo de vivienda
+
+![image.png](attachment:a202463a-c593-42dd-9748-188e0ff243cf:image.png)
+
+| Año | Vivienda Nueva | Vivienda Usada | Mejoramiento | Otros Programas |
+| --- | --- | --- | --- | --- |
+| 2022–2023 | 81 | 163 | 35 | 20 |
+| 2023–2024 | 69 | 178 | 53 | 23 |
+| 2024–2025 | 93 | 152 | 108 | 31 |
+
+> **Vivienda usada** es consistentemente la modalidad más demandada, aunque bajó en el último año 2024–2025 respecto a 2023–2024. **Vivienda nueva** tuvo un repunte importante en 2024–2025 de 93 créditos (+34.78%) mostrando avances en la demanda de este tipo de vivienda.
+> 
+
+### Participación de Instituciones Financieras
+
+![image.png](attachment:9abb0cf5-7444-45f9-960e-0a63e957f2d8:image.png)
+
+| Año | INFONAVIT | FOVISSSTE | CNBV | SHF | Otros |
+| --- | --- | --- | --- | --- | --- |
+| 2022–2023 | 130 | 76 | 76 | 17 | 0 |
+| 2023–2024 | 189 | 66 | 64 | 4 | 0 |
+| 2024–2025 | 260 | 57 | 58 | 9 | 0 |
+
+> INFONAVIT domina el mercado, pero ha incrementado notablemente su participación: de 130 a 260 créditos en tres años. FOVISSSTE y CNBV muestran una ligera tendencia a la baja. Esto indica una concentración en crédito social tradicional .
+> 
+
+### **Análisis por Nivel de Ingreso (solo vivienda nueva)**
+
+![output (67).png](attachment:d7b35eb5-92ce-4859-9197-df78b87c66a1:output_(67).png)
+
+| Rango Ingreso (Medido en UMA´s) | Rango Ingreso (Medido en MXN) | Créditos 2022–2023 | Créditos 2023–2024 | Créditos 2024–2025 |
+| --- | --- | --- | --- | --- |
+| ≤ a 2.6  | Menor a MXN $8,942.596  | 6 | 4 | 9 |
+| 2.61 a 4.00  | MXN $8,976.99 a $13,757.84 | 11 | 6 | 9 |
+| 4.01 a 6.00 | MXN $13,792.23 a $20,636.76  | 15 | 6 | 22 |
+| 6.01 a 9.00 | MXN $20,671.15 a $30,955.14  | 13 | 12 | 17 |
+| 9.01 a 12.00 | MXN $30,989.53 a $41,273.52  | 9 | 11 | 12 |
+| > de 12  | Mayor a MXN $41,273.52 | 27 | 14 | 24 |
+
+> Los hogares con ingresos **mayores a MXN $41,000** son los que consistentemente obtienen más créditos A su vez , ingresos **medios entre MXN $14,000 a $21,000** crecieron considerablemente en 2024–2025.Los ingresos **bajos menores a MXN 14,000** siguen siendo una minoría en la adquisición de vivienda nueva.
+> 
+> 
+> Este patrón sugiere que las condiciones crediticias favorecen a segmentos de clase media-alta y alta en Tulancingo de Bravo.
+> 
+
+### Valor Promedio por Tipo de Vivienda
+
+| Año | Casa Nueva ($ Promedio) | Casa Usada ($ Promedio) |
+| --- | --- | --- |
+| 2022–2023 | $1,020,581.09 | $1,017,479.84 |
+| 2023–2024 | $1,159,253.41 | $974,474.13 |
+| 2024–2025 | $1,233,109.95 | $997,851.94 |
+
+> Las **casas nuevas** por medio de financiamientos han incrementado su valor promedio cada año, pasando de $1.02M a $1.23M en tres años (+20.8%).
+> 
+
+---
+
+# 9 Identificación de Cliente Potencial
+
+Este apartado presenta los perfiles sociodemográficos, geográficos y conductuales más relevantes para cada modelo habitacional. La segmentación permite focalizar esfuerzos comerciales, creativos y de medios según el tipo de comprador ideal.
+
+## 🏡 Modelo Tenerife
+
+**Perfil INFONAVIT | Técnicos y Mandos Medios**
+
+| Variable | Detalle |
+| --- | --- |
+| 💰 Precio base | Desde MXN $1.6 M
+(2 recámaras) |
+| 📍 Ubicación | Tulancingo, Pachuca, Zempoala, Cd. Sahagún (radio 15 km) |
+| **📌** Intereses | INFONAVIT, casas de interés medio, ahorro familiar, hogar y decoración |
+| 🧠 Comportamientos | Visitas a sitios de vivienda, interés en cotizaciones y mudanzas |
+| 👔 Profesiones | Técnicos, operadores de maquinaria, jefes de almacén, instaladores |
+
+### 🎯**Interpretación Estratégica:**
+
+El modelo Tenerife atrae a trabajadores técnicos y operativos en sectores industriales o de mantenimiento con empleo formal. Su comportamiento digital refleja intención de compra activa y afinidad con soluciones INFONAVIT. Este grupo es:
+
+- Sensible al precio, pero altamente interesado en la estabilidad familiar.
+
+## 🏡 Modelo Pontevedra
+
+**Perfil Profesionista Consolidado y Empresario Medio**
+
+| Variable | Detalle |
+| --- | --- |
+| 💰 Precio base | Desde $1.87 millones MXN 
+(3 recámaras) |
+| 📍 Ubicación | Tulancingo, Pachuca, Zumpango, Tepeapulco (radio 20 km) |
+| **📌** Intereses | Vivienda nueva, inversión patrimonial, decoración, educación superior |
+| 🧠 Comportamientos | Propietarios buscando upgrade, compradores en Marketplace |
+| 👔 Profesiones | Directores, ingenieros, docentes, diseñadores industriales |
+
+### 🎯 **Interpretación Estratégica:**
+
+Pontevedra responde a un comprador con trayectoria laboral consolidada, generalmente con historial crediticio sólido. Se interesan:
+
+- Mejorar su vivienda como en consolidar patrimonio
+- Presentan un perfil híbrido: racional en crédito
+- Emocional en equipamiento del hogar.
+
+## 🏡 Modelo Marbella
+
+**Perfil Mixto: Operativos Calificados y Administrativos**
+
+| Variable | Detalle |
+| --- | --- |
+| 💰 Precio base | Desde $1.89 millones MXN 
+(3 recámaras) |
+| 📍 Ubicación | Tulancingo, Pachuca, Cd. Sahagún, Apan, Tepeji del Río |
+| **📌** Intereses | Estilo de vida familiar, cultura, créditos INFONAVIT/FOVISSSTE |
+| 🧠 Comportamientos | Comparan desarrollos, buscan equilibrio entre precio y comodidad |
+| 👔 Profesiones | Técnicos en mantenimiento y salud, jefes de área, representantes |
+
+### 🎯 **Interpretación Estratégica:**
+
+Este modelo tiene mayor versatilidad y alcanza a compradores aspiracionales con ingresos medios. Valoran:
+
+- El diseño moderno
+- La estabilidad del hogar
+- La posibilidad de adquirir mediante crédito tradicional
+
+Son un objetivo ideal para campañas con narrativa emocional y accesible.
+
+## 🏡 Modelo Navarra
+
+**Perfil Ejecutivo y Alto Ingreso Bancarizado**
+
+| Variable | Detalle |
+| --- | --- |
+| 💰 Precio base | Desde $2.67 millones MXN (4 recámaras) |
+| 📍 Ubicación | Tulancingo, Pachuca, Querétaro, Zumpango, zona norte CDMX (20–30 km) |
+| **📌** Intereses | Propiedades premium, inversión patrimonial, seguridad residencial |
+| 🧠 Comportamientos | Bancarización (CNBV), seguimiento de proyectos premium |
+| 👔 Profesiones | Directivos, empresarios, financieros, ejecutivos sector público |
+
+### 🎯 **Interpretación Estratégica:**
+
+Navarra está diseñado para compradores con alto poder adquisitivo y comportamiento bancarizado. Su toma de decisión se basa en la plusvalía, exclusividad y prestigio. Requieren:
+
+- Enfoque de marketing más sofisticado
+- Lenguaje patrimonial
+- Trato personalizado
+- Argumentos financieros sólidos.
+
+---
+
+# 10 Análisis de la Competencia
+
+Posterior a ejecutar un análisis exploratorio sobre la oferta de casas en la ciudad de Tulancingo de Bravo, existen alrededor de 176 casas ofertadas en diversos canales inmobiliarios y de tráfico web con distintas características y ubicaciones. Cabe señalar que, aunque la oferta es finita y limitada debido a las condiciones generales del mercado inmobiliario de Tulancingo, es necesario crear un filtro para no contaminar el análisis y tener un estudio lo más preciso posible. Para ello, destacamos los siguientes factores que influyen en la selección de las viviendas:
+
+- Las Casas deben ser nuevas
+- Las Casas (preferiblemente) debe encontrarse dentro de un fraccionamiento
+- Los Casas deben encontrarse en Tulancingo de Bravo.
+
+Como resultado, identificamos un total de 25 Casas que potencialmente cumplen con las características antes mencionadas y se muestran a continuación.
+
+| N° | **Nombre del Fraccionamiento** | Dirección | **Precio** | **M² Terr.** | **M² Const** | Costo **M²** Terr. | Costo **M²** Const. | 🛌🏽 | 🚽 | 🚗 | Amenidades | Link |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Colonia Napateco | https://maps.app.goo.gl/MD5AB5PAHDcC3QAf9 | $1,400,000 | 105 | 132 | $17,142.86 | $13,636.36 | 3 | 2.5 | 1 | Patio de Servicios 
+Jardin
+Estudio | [URL 1](https://propiedades.com/inmuebles/casa-en-venta-sc-sn-napateco-hidalgo-29696021#remates=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=7) |
+| 2 | Privada habitacional del bosque | https://maps.app.goo.gl/pdn1GZc1DyL5VaKV6 | $1,480,000 | 90 | 125 | $20,000.00 | $14,400.00 | 3 | 2.5 | 1 | Patio de servicio
+cuarto de lavado  | [URL 2](https://propiedades.com/inmuebles/casa-en-venta-pedregal-de-san-francisco-hidalgo-29820415#pagina=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=42) |
+| 3 | Col. Unidad Magisterial San José. | https://maps.app.goo.gl/hozUULpWqKwCa1pH6 | $1,550,000 | 105 | 143 | $17,142.86 | $12,587.41 | 4 | 3 | 1 | Cisterna de 5,000 lts
+Cocina Equipada 
+Closet en Recamaras | [URL 3](https://propiedades.com/inmuebles/casa-en-venta-tulancingo-hidalgo-29820405#remates=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=34) |
+| 4 | Colonia San Isidro | https://maps.app.goo.gl/5phAyjjdZNtpiQQBA | $1,570,000 | 120 | 155 | $15,000.00 | $11,612.90 | 3 | 3 | 1 | Interior forrado de piedril (acabado tipo piedra)
+Jardín frontal y posterior
+Acceso techado
+Patio de servicio techado
+Doble altura en interiore | [URL 4](https://propiedades.com/inmuebles/casa-en-venta-san-isidro-hidalgo-29960992#remates=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=25) |
+| 5 | Colonia El Paraíso | https://maps.app.goo.gl/JkAw5rAWVhvYq4NC7 | $1,640,000 | 95 | 135 | $18,947.37 | $13,333.33 | 3 | 1 | 1 | Cisterna de 5,000 lts
+Acabados de primera calidad | [URL 5](https://propiedades.com/inmuebles/casa-en-venta-el-paraiso-hidalgo-29820347#remates=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=44) |
+| 6 | Fraccionamiento Villas de Santa María | https://maps.app.goo.gl/GRJPjfPjim5Jf3G58 | $1,700,000 | 105 | 120 | 16,190.47 | 14,166.66 | 3 | 2 | 2 | Patio de servicio Jardín
+Cisterna de 4,000 lts Cocina equipada | [URL 6](https://www.facebook.com/groups/792945437518275/posts/3647474218732035/?_rdr) |
+| 7 | **Colonia El Magisterio** | https://www.google.com/maps/search/?api=1&query=20.07669%2C-98.3994  | $1,800,000 | 121 | 130 | $14,876.03 | $13,846.15 | 3 | 3 | 3 | Patio de servicio
+Jardín
+Cisterna de 4,000 lts | [URL 7](https://propiedades.com/inmuebles/casa-en-venta-sc-sn-el-magisterio-hidalgo-29869517#tipos=casas-venta&area=tulancingo-de-bravo&pos=12) |
+| 8 | Colonia Plan de Ayala | https://goo.gl/maps/k8NQiDETwdPvhrcA7  | $1,800,000 | 105 | 140 | $17,142.86 | $12,857.14 | 3 | 2.5 | 2 | Servicios Ocultos
+Roof Garden
+Patio de servicio
+Jardín | [URL 8](https://propiedades.com/inmuebles/casa-en-venta-plan-de-ayala-hidalgo-29933231#remates=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=37) |
+| 9 | Fraccionamiento San Andrés | https://goo.gl/maps/hYQZQBfUHT9DEt5H7  | $1,800,000 | 133 | 135 | $13,533.83 | $13,333.33 | 3 | 1.5 | 2 | Patio trasero
+Área de lavado
+ | [URL 9](https://propiedades.com/inmuebles/casa-en-venta-jaltepec-hidalgo-29820431#pagina=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=41) |
+| 10 | Colonia Plan de Ayala | https://goo.gl/maps/AZuwRQnbtxy8kMaU8  | $1,800,000 | 105 | 154 | $17,142.86 | $11,688.31 | 3 | 1.5 | 2 | Área de Servicio
+Closet
+Cisternas
+Roof Garden | [URL 10](https://propiedades.com/inmuebles/casa-en-venta-sn-plan-de-ayala-hidalgo-28374247#pagina=3&tipos=casas-venta&area=tulancingo-de-bravo&pos=37) |
+| 11 | Privada San Jorge | https://goo.gl/maps/rwrJa4wARLPe59dF7  | $1,980,000 | 112 | 121 | $16,071.43 | $14,876.03 | 3 | 2 | 2 | Patio de servicio
+Cocina con barra  | [URL 11](https://propiedades.com/inmuebles/casa-en-venta-medias-tierras-hidalgo-29820398#pagina=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=26) |
+| 12 | Privada. residencial San Andrés | https://goo.gl/maps/ZvpyHERRALqLWUqv9  | $2,100,000 | 150 | 154 | $12,000.00 | $11,688.31 | 3 | 2.5 | 1 | Jardín
+Patio central
+Terraza
+cisterna de 5,000 lts | [URL 12](https://propiedades.com/inmuebles/casa-en-venta-jaltepec-hidalgo-29820430#pagina=3&tipos=casas-venta&area=tulancingo-de-bravo&pos=16) |
+| 13 | Colonia Plan de Ayala | https://goo.gl/maps/Vv9LtbAECgbEE5TU6  | $2,150,000 | 105 | 140 | $17,142.86 | $12,857.14 | 3 | 1.5 | 2 | Roof Garden Servicios Ocultos | [URL 13](https://propiedades.com/inmuebles/casa-en-venta-plan-de-ayala-hidalgo-29933230#remates=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=33) |
+| 14 |  Colonia Plan de Ayala | https://goo.gl/maps/eYCQ6DxJvsjyukLP8  | $2,150,000 | 105 | 165 | $17,142.86 | $10,909.09 | 3 | 2 | 2 | Roof Garden
+Servicios Ocultos
+Patio Trasero
+Estudio | [URL 14](https://propiedades.com/inmuebles/casa-en-venta-sc-sn-plan-de-ayala-hidalgo-29718044#tipos=casas&area=plan-de-ayala-tulancingo-de-bravo&pos=1) |
+| 15 | Colonia San Andrés | https://goo.gl/maps/zh6zR45AcpxS7CQg8  | $2,150,000. | 150 | 154 | $12,000.00 | $11,688.31 | 3 | 2 | 1 | Patio central
+Cuarto de lavado
+Terraza
+Jardín
+Servicios Ocultos | [URL 15](https://propiedades.com/inmuebles/casa-en-venta-sn-vista-real-hidalgo-28420360#pagina=4&tipos=casas-venta&area=tulancingo-de-bravo&pos=17) |
+| 16 |  Fraccionamiento San Daniel | https://goo.gl/maps/izXEQYnzjygAYcZb6  | $2,195,000 | 105 | 130 | $17,142.86 | $13,846.15 | 3 | 2.5 | 2 | Jardin Central y Posterior
+Cisterna de 8,000 lts
+Cuarto de Lavado
+Cimientos reforzados
+Varilla y losa maciza
+Estuco en muros
+Pisos de porcelanato
+Cancelaría negra | [URL 16](https://propiedades.com/inmuebles/casa-en-venta-sc-sn-minera-secc-200-hidalgo-29384972#remates=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=23) |
+| 17 | Colonia Residencial Santa Fe | https://goo.gl/maps/soPCPy3iczphF3z88  | $2,200,000 | 120 | 220 | $15,000.00 | $8,181.82 | 3 | 3.5 | 1 | Calentador
+Tinaco
+Cisterna de 8,000 lts | [URL 17](https://propiedades.com/inmuebles/casa-en-venta-carretera-tulancingo-jaltepec-residencial-santa-fe-hidalgo-29388329#pagina=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=3) |
+| 18 | Constitución, Colonia Tulancingo Centro |  https://goo.gl/maps/BhwjRDap6cDU4tQi6  | $2,200,000 | 105 | 170 | $17,142.86 | $10,588.24 | 4 | 3 | 2 | Cocina integral con barra
+Seguridad
+Cisterna | [URL 18](https://propiedades.com/inmuebles/casa-en-venta-constitucion-tulancingo-centro-hidalgo-29306241#pagina=3&tipos=casas-venta&area=tulancingo-de-bravo&pos=14) |
+| 19 | Privadas Asturias | https://goo.gl/maps/5nDoHtr13orPDv7C9  | $2,300,000 | 119 | 150 | $15,126.05 | $12,000.00 | 3 | 1.5 | 2 | Cisterna
+Patio de servicio | [URL 19](https://propiedades.com/inmuebles/casa-en-venta-ampliacion-rojo-gomez-hidalgo-29820341#pagina=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=19) |
+| 20 | Fraccionamiento Cima Dorada | https://goo.gl/maps/Smw3CXGqfXG99vP99  | $2,400,000 | 105 | 160 | $17,142.86 | $11,250.00 | 4 | 3 | 2 | Cisterna de 5,000 lts
+Cocina equipada con barra desayunador
+Area de Lavado
+Roof Garden | [URL 20](https://propiedades.com/inmuebles/casa-en-venta-la-canada-hidalgo-29820355#remates=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=43) |
+| 21 | Residencial Terranova  | https://goo.gl/maps/DhLCUKSKK8Vya3xE8  | $2,695,000 | 202 | 135 | $8,910.89 | $13,333.33 | 3 | 2.5 | 2 | Cocina integral con barra desayunador
+Jardín interior y jardín trasero
+Cuarto de lavado
+Cisterna de 9,000 litros
+Gas estacionario
+Roof garden con iluminación y tarja | [URL 21](https://propiedades.com/inmuebles/casa-en-venta-carretera-tulancingo-huachinango-o-villas-de-la-canada-hidalgo-28966227#pagina=3&tipos=casas-venta&area=tulancingo-de-bravo&pos=31) |
+| 22 | Residencial Terranova | https://goo.gl/maps/1RRADCdrHNpyh1kE9  | $2,695,000 | 203 | 135 | $8,867.00 | $13,333.33 | 3 | 2.5 | 2 | Cocina integral con barra desayunador
+Jardín interior y jardín trasero
+Roof garden iluminado con asador
+Cisterna de 8,000 lts
+Gas estacionario | [URL 22](https://propiedades.com/inmuebles/casa-en-venta-santiago-caltengo-hidalgo-29820350#remates=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=27) |
+| 23 | Colonia Polanco | https://goo.gl/maps/8mpdjxvbcdcgekji6  | $2,700,000 | 150 | 190 | $12,000.00 | $9,473.68 | 3 | 2.5 | 2 | Closet
+Jardin
+Roof Garden | [URL 23](https://propiedades.com/inmuebles/casa-en-venta-homero-polanco-hidalgo-27140953#pagina=4&tipos=casas-venta&area=tulancingo-de-bravo&pos=5) |
+| 24 | Residencial San Pedro | https://goo.gl/maps/vECinNuuh9qTE9Pa6  | $2,779,000 | 144 | 190 | $12,500.00 | $9,473.68 | 3 | 2.5 | 2 | Closet y Piso Laminado
+Cocina integral con isla
+Cisterna de 5,000 litro
+Servicios ocultos
+Áreas verdes
+Estacionamiento para visitantes
+Acceso controlado
+Caseta de vigilancia | [URL 24](https://propiedades.com/inmuebles/casa-en-venta-plan-de-ayala-hidalgo-29820334#remates=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=36) |
+| 25 | **Colonia San Francisco Huatengo** | https://goo.gl/maps/eZidvHA1sLXbrMpj8  | $2,790,000 | 126 | 140 | $14,285.71 | $12,857.14 | 3 | 3,5 | 2 | Cocina equipada con acabados de lujo, barra, vídeo portero y sistema de sonido Alexa
+Sala de TV 
+Estudio 
+Jardín con fuente 
+Cisterna de 8,000 lts
+Área de lavado
+- Impermeabilizante con garantía de 5 años
+- Roof garden  | [URL 25](https://propiedades.com/inmuebles/casa-en-venta-carlos-pellicer-100-san-francisco-huatengo-hidalgo-26629298#remates=2&tipos=casas-venta&area=tulancingo-de-bravo&pos=10) |
+
+---
+
+# Disclaimer
+
+Este informe ha sido elaborado con base en información recopilada de diversas fuentes
+públicas y privadas, junto con análisis propios realizados a través de herramientas
+estadísticas y tecnológicas avanzadas. El objetivo principal es proporcionar una
+visión integral del mercado identificando tendencias, oportunidades y riesgos
+clave para facilitar la toma de decisiones estratégicas por parte de los lectores.
+
+Se recomienda a los interesados complementar este reporte con asesoría
+profesional y estudios adicionales que profundicen en las áreas de mayor interés.
+Por último, la información y las proyecciones presentadas en este informe reflejan la situación
+al momento de su elaboración, por lo que no se garantiza su precisión en futuros contextos o
+escenarios de mercado.
