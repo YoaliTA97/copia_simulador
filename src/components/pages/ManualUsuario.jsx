@@ -4,6 +4,7 @@
  */
 
 import { useEffect } from 'react'
+import { Helmet } from 'react-helmet-async'
 import { motion } from 'framer-motion'
 import {
   ArrowLeft, Book, Map, Settings, BarChart3, FileText,
@@ -371,11 +372,18 @@ export default function ManualUsuario({ onNavigate }) {
   ]
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 industrial-grid py-12 px-4">
-      <div className="max-w-5xl mx-auto">
-        {/* Header */}
-        <motion.div
-          className="mb-12"
+    <>
+      <Helmet>
+        <title>Manual de Usuario - Simulador Financiero Inmobiliario | Datalpine</title>
+        <meta name="description" content="Guía completa para usar el simulador financiero inmobiliario de Datalpine. Aprende a crear simulaciones de crédito, analizar riesgo crediticio y generar reportes profesionales en 15 minutos." />
+        <link rel="canonical" href="https://datalpine.mx/manual-usuario" />
+      </Helmet>
+
+      <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 industrial-grid py-12 px-4">
+        <div className="max-w-5xl mx-auto">
+          {/* Header */}
+          <motion.div
+            className="mb-12"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
         >
@@ -674,5 +682,6 @@ export default function ManualUsuario({ onNavigate }) {
         </motion.div>
       </div>
     </div>
+    </>
   )
 }

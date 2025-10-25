@@ -4,6 +4,7 @@
  */
 
 import { useEffect } from 'react'
+import { Helmet } from 'react-helmet-async'
 import { Shield, FileText, Scale, ArrowLeft } from 'lucide-react'
 
 export default function TerminosCondiciones({ onNavigate }) {
@@ -13,7 +14,14 @@ export default function TerminosCondiciones({ onNavigate }) {
   }, [])
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 py-20 px-4">
+    <>
+      <Helmet>
+        <title>Términos y Condiciones - Simulador Financiero Datalpine</title>
+        <meta name="description" content="Términos y condiciones de uso del simulador financiero inmobiliario Datalpine. Información legal para desarrolladores inmobiliarios en México." />
+        <link rel="canonical" href="https://datalpine.mx/terminos" />
+      </Helmet>
+
+      <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 py-20 px-4">
       <div className="max-w-4xl mx-auto">
         {/* Back Button */}
         <button
@@ -458,5 +466,6 @@ export default function TerminosCondiciones({ onNavigate }) {
         </div>
       </div>
     </div>
+    </>
   )
 }

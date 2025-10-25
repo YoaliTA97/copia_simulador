@@ -4,6 +4,7 @@
  */
 
 import { useEffect } from 'react'
+import { Helmet } from 'react-helmet-async'
 import { AlertTriangle, CheckCircle, XCircle, ArrowLeft } from 'lucide-react'
 
 export default function PoliticasUso({ onNavigate }) {
@@ -13,7 +14,14 @@ export default function PoliticasUso({ onNavigate }) {
   }, [])
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 py-20 px-4">
+    <>
+      <Helmet>
+        <title>Políticas de Uso - Simulador Financiero Datalpine</title>
+        <meta name="description" content="Políticas de uso aceptable del simulador financiero inmobiliario Datalpine. Reglas y lineamientos para desarrolladores en México." />
+        <link rel="canonical" href="https://datalpine.mx/politicas-uso" />
+      </Helmet>
+
+      <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 py-20 px-4">
       <div className="max-w-4xl mx-auto">
         {/* Back Button */}
         <button
@@ -299,5 +307,6 @@ export default function PoliticasUso({ onNavigate }) {
         </div>
       </div>
     </div>
+    </>
   )
 }

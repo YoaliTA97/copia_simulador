@@ -3,6 +3,7 @@
  * Página principal de datalpine.mx optimizada para SEO
  */
 
+import { Helmet } from 'react-helmet-async'
 import HeroSection from '../landing/HeroSection'
 import SocialProofSection from '../landing/SocialProofSection'
 import ProductShowcase from '../landing/ProductShowcase'
@@ -29,9 +30,25 @@ export default function DatapineLanding({ onNavigate }) {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 industrial-grid">
-      {/* Hero Section */}
-      <HeroSection onAgendarDemo={handleAgendarDemo} onNavigate={onNavigate} />
+    <>
+      <Helmet>
+        <title>Simulador Financiero Inmobiliario Gratis | Crédito Hipotecario México 2025 - Datalpine</title>
+        <meta name="description" content="Simulador financiero gratuito para créditos hipotecarios en México. Calcula TIR, VAN, DTI y análisis de riesgo crediticio en 15 minutos. Modelo profesional con integración INFONAVIT, FOVISSSTE e IMSS." />
+        <link rel="canonical" href="https://datalpine.mx/simulador" />
+
+        <meta property="og:title" content="Simulador Financiero Inmobiliario Gratis | Datalpine" />
+        <meta property="og:description" content="Calcula TIR, VAN, DTI y riesgo crediticio de tu desarrollo inmobiliario en 15 minutos. Modelo profesional para México." />
+        <meta property="og:url" content="https://datalpine.mx/simulador" />
+        <meta property="og:type" content="website" />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Simulador Financiero Inmobiliario Gratis | Datalpine" />
+        <meta name="twitter:description" content="Calcula TIR, VAN, DTI y riesgo crediticio en 15 minutos." />
+      </Helmet>
+
+      <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 industrial-grid">
+        {/* Hero Section */}
+        <HeroSection onAgendarDemo={handleAgendarDemo} onNavigate={onNavigate} />
 
       {/* Social Proof - Métricas y Testimonios */}
       <SocialProofSection />
@@ -57,8 +74,9 @@ export default function DatapineLanding({ onNavigate }) {
       {/* FAQ - Preguntas frecuentes */}
       <FAQSection />
 
-      {/* Final CTA */}
-      <FinalCTASection onAgendarDemo={handleAgendarDemo} />
-    </div>
+        {/* Final CTA */}
+        <FinalCTASection onAgendarDemo={handleAgendarDemo} />
+      </div>
+    </>
   )
 }

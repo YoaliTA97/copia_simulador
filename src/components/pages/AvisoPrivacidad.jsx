@@ -4,6 +4,7 @@
  */
 
 import { useEffect } from 'react'
+import { Helmet } from 'react-helmet-async'
 import { Shield, Lock, Eye, UserX, FileText, ArrowLeft } from 'lucide-react'
 
 export default function AvisoPrivacidad({ onNavigate }) {
@@ -13,7 +14,14 @@ export default function AvisoPrivacidad({ onNavigate }) {
   }, [])
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 py-20 px-4">
+    <>
+      <Helmet>
+        <title>Aviso de Privacidad - Simulador Financiero Datalpine</title>
+        <meta name="description" content="Aviso de privacidad de Datalpine conforme a la LFPDPPP de México. Protección de datos personales y políticas de privacidad." />
+        <link rel="canonical" href="https://datalpine.mx/aviso-privacidad" />
+      </Helmet>
+
+      <div className="min-h-screen bg-gradient-to-br from-industrial-900 via-industrial-800 to-industrial-900 py-20 px-4">
       <div className="max-w-4xl mx-auto">
         {/* Back Button */}
         <button
@@ -345,5 +353,6 @@ export default function AvisoPrivacidad({ onNavigate }) {
         </div>
       </div>
     </div>
+    </>
   )
 }
